@@ -13,8 +13,8 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           {/* Brand Summary */}
           <div className="md:col-span-4 space-y-4">
-            <Link to={ROUTES.home} className="inline-flex items-center">
-              <BrandMark />
+            <Link to={ROUTES.home} className="inline-flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#246B9E]">
+              <BrandMark size="footer" />
             </Link>
             <p className="text-sm font-medium text-[#10243B]/85 dark:text-[#F3F6FA]/90">
               {t.footer.tagline}

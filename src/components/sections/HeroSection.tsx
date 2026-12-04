@@ -30,7 +30,7 @@ export function HeroSection() {
           {/* Left Narrative */}
           <div className="flex flex-col justify-center lg:col-span-6">
             <div className="mb-5">
-              <BrandMark />
+              <BrandMark size="hero" />
             </div>
 
             <h1 className="text-[clamp(2.25rem,4.2vw,3.75rem)] font-extrabold leading-[1.06] tracking-tight text-[#10243B] dark:text-white">
