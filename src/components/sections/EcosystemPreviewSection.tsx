@@ -8,7 +8,10 @@ export function EcosystemPreviewSection() {
   const { t } = useLanguage();
 
   return (
-    <section className="border-b border-[#10243B]/10 bg-[#F3F6FA] py-16 sm:py-20 dark:border-white/10 dark:bg-[#0E1E31]">
+    <section
+      id="features-overview"
+      className="border-b border-[#10243B]/10 bg-[#F3F6FA] py-16 sm:py-20 dark:border-white/10 dark:bg-[#0E1E31]"
+    >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
           <div className="space-y-6 lg:col-span-5">
@@ -38,20 +41,25 @@ export function EcosystemPreviewSection() {
             </Link>
           </div>
 
-          <div className="divide-y divide-[#10243B]/10 rounded-2xl border border-[#10243B]/10 bg-white lg:col-span-7 dark:divide-white/10 dark:border-white/10 dark:bg-[#152A42]">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-7">
             {t.features.modules.map((mod) => (
-              <div key={mod.id} className="p-5 sm:p-6">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h3 className="text-base font-semibold text-[#10243B] sm:text-lg dark:text-white">
-                    {mod.name}
-                  </h3>
-                  <span className="font-mono text-xs font-medium text-[#246B9E] dark:text-[#75C8D9]">
-                    {mod.statusLabel}
-                  </span>
+              <div
+                key={mod.id}
+                className="flex flex-col justify-between rounded-2xl border border-[#10243B]/10 bg-white p-5 dark:border-white/10 dark:bg-[#152A42]"
+              >
+                <div>
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h3 className="text-base font-semibold text-[#10243B] dark:text-white">
+                      {mod.name}
+                    </h3>
+                    <span className="font-mono text-[11px] font-medium text-[#246B9E] dark:text-[#75C8D9]">
+                      {mod.statusLabel}
+                    </span>
+                  </div>
+                  <p className="mt-2 text-sm leading-relaxed text-[#10243B]/75 dark:text-[#F3F6FA]/80">
+                    {mod.summary}
+                  </p>
                 </div>
-                <p className="mt-2 text-sm leading-relaxed text-[#10243B]/75 dark:text-[#F3F6FA]/80">
-                  {mod.summary}
-                </p>
               </div>
             ))}
           </div>

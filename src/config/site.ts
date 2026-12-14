@@ -3,6 +3,8 @@ export const SITE_CONFIG = {
   productName: 'ROWEA Weather',
   slogan: 'Weather. Everywhere.',
   supportingPhrase: 'A smarter view of our world.',
+  appUrl: 'https://rowea.pages.dev',
+  supportEmail: 'rowea.support@gmail.com',
   defaultUrl: (typeof import.meta !== 'undefined' && import.meta.env?.VITE_SITE_URL) || 'https://rowea.app',
   repositorySlug: 'rowea-website',
   images: {

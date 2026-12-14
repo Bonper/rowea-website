@@ -7,47 +7,47 @@ export const en: TranslationCatalog = {
       '/': {
         title: 'ROWEA — Global Weather Platform | Weather. Everywhere.',
         description:
-          'Weather. Everywhere. A smarter view of our world. Explore the ROWEA global weather platform and find the right release path for your device.',
+          'Weather. Everywhere. A smarter view of our world. Explore ROWEA Weather for real-time conditions, interactive maps, air quality, and proactive alerts across every device.',
       },
       '/features': {
         title: 'Features — ROWEA Global Weather Platform',
         description:
-          'Explore the planned ROWEA ecosystem: ROWEA Weather, Radar, Alerts, Air, and Climate.',
+          'Explore all eight ROWEA Weather capabilities: Real-time Weather, Forecasts, Interactive Map, Alerts, Air Quality, Weather Insights, Saved Locations, and Personalization.',
       },
       '/download': {
-        title: 'Download ROWEA — Platform Guidance & Release Readiness',
+        title: 'Download & Web Access — ROWEA Weather',
         description:
-          'Check device-aware installation guidance for Android APK, iOS Safari PWA, Windows, macOS, Linux, and Huawei devices.',
+          'Launch ROWEA Weather in your browser or follow tailored installation guidance for iOS, Android, Windows, macOS, Linux, and Huawei devices.',
       },
       '/installation': {
         title: 'Installation Guide — ROWEA Multi-Platform Setup',
         description:
-          'Step-by-step installation instructions for ROWEA on Android, iPhone, iPad, Windows, macOS, Linux, and Huawei.',
+          'Step-by-step instructions to install and access ROWEA Weather on iPhone, iPad, Android, Windows, macOS, Linux, and Huawei.',
       },
       '/pricing': {
-        title: 'Pricing — ROWEA Free & Premium Overview',
+        title: 'Free & Premium — ROWEA Weather Plans',
         description:
-          'Learn about the planned ROWEA Freemium model: essential weather tools for everyone and upcoming Premium capabilities.',
+          'Compare ROWEA Free and ROWEA Premium: everyday global weather tools free forever, plus 14-day outlook, multi-layer maps, AQI, and custom alerts.',
       },
       '/about': {
-        title: 'About ROWEA — Vision & Global Weather Architecture',
+        title: 'About ROWEA — Global Weather Platform',
         description:
-          'Discover ROWEA’s mission to build a clear, reliable global weather platform across every screen.',
+          'Discover ROWEA’s mission to bring clear, calm, and accessible weather intelligence to users worldwide.',
       },
       '/support': {
-        title: 'Support & FAQ — ROWEA Global Weather Platform',
+        title: 'Support & FAQ — ROWEA Weather',
         description:
-          'Frequently asked questions about ROWEA platform compatibility, installation paths, and Phase 1 release status.',
+          'Answers to frequently asked questions about ROWEA Weather, Free vs. Premium plans, multi-device access, and contacting support.',
       },
       '/privacy': {
-        title: 'Privacy Policy — ROWEA Website',
+        title: 'Privacy Policy — ROWEA',
         description:
-          'Understand how the ROWEA showcase website handles browser preferences and standard hosting infrastructure logs.',
+          'How the ROWEA website handles display preferences, browser-side device guidance, and standard web hosting traffic.',
       },
       '/terms': {
-        title: 'Terms of Service — ROWEA Website',
+        title: 'Terms of Service — ROWEA',
         description:
-          'Terms governing informational use of the ROWEA Phase 1 brand and software distribution website.',
+          'Terms governing informational use of the ROWEA introduction website and access to ROWEA Weather.',
       },
       notFound: {
         title: 'Page Not Found — ROWEA',
@@ -57,11 +57,10 @@ export const en: TranslationCatalog = {
   },
   common: {
     skipToContent: 'Skip to main content',
-    demoLabel: 'Demo / Concept Preview',
-    conceptPreviewNote: 'Illustrative interface concept only — not live meteorological telemetry.',
+    interfacePreviewLabel: 'Interface Preview',
     comingSoon: 'Coming Soon',
-    planned: 'Planned',
     exploreRowea: 'Explore ROWEA',
+    openWebApp: 'Open Web App',
     getTheApp: 'Get the App',
     viewInstallGuide: 'Installation Guide',
     changeDevice: 'Change device',
@@ -92,8 +91,10 @@ export const en: TranslationCatalog = {
     companyHeading: 'Resources',
     legalHeading: 'Legal',
     preferencesHeading: 'Preferences',
-    phaseNotice:
-      'Phase 1 brand and distribution portal. Ecosystem modules and native packages are currently in development and clearly labeled where not yet released.',
+    contactLabel: 'Support email',
+    liveAppLabel: 'Launch ROWEA Weather',
+    portalNotice:
+      'Official introduction and device guidance portal for ROWEA Weather. Open the live web application anytime at rowea.pages.dev.',
   },
   home: {
     hero: {
@@ -101,196 +102,242 @@ export const en: TranslationCatalog = {
       headline: 'Weather. Everywhere.',
       subheadline: 'A smarter view of our world.',
       description:
-        'ROWEA is being engineered as a unified global weather platform combining clear forecasts, atmospheric mapping, air quality context, and multi-device delivery across mobile and desktop.',
-      primaryCta: 'Get the App',
-      secondaryCta: 'Explore ROWEA',
+        'ROWEA Weather brings real-time conditions, hourly and multi-day forecasts, interactive atmospheric maps, air quality tracking, and severe weather alerts into one clear, intuitive global experience.',
+      primaryCta: 'Explore ROWEA',
+      secondaryCta: 'View Core Features',
       imageAlt: 'High-altitude coastal ocean horizon with layered morning clouds representing global atmospheric scale',
+      captionBadge: 'Live Web Platform',
     },
     intro: {
       heading: 'Designed for atmospheric clarity across every screen',
-      lead: 'Weather information should feel calm, readable, and grounded—never buried beneath visual noise.',
-      body: 'ROWEA brings together human-centered design and modern meteorological architecture so everyday commuters, travelers, and planners can follow changing conditions effortlessly across Android, iOS, desktop, and Huawei ecosystems.',
+      lead: 'Track live weather, review upcoming trends, and monitor places you care about without clutter or guesswork.',
+      body: 'Built for everyday commuters, travelers, and global planners, ROWEA Weather unites clear visual forecasts, global location search, insightful temperature and rainfall trends, and timely weather alerts in a calm bilingual interface.',
       principles: [
         {
-          title: 'Platform-Neutral Delivery',
+          title: 'Real-Time & Forward-Looking',
           description:
-            'Thoughtful distribution across Android APK and standards-based Progressive Web Apps without forcing a single vendor ecosystem.',
+            'Follow live temperature, feels-like, wind, UV, humidity, and hourly-to-multi-day outlooks at a single glance.',
         },
         {
-          title: 'Honest Product Readiness',
+          title: 'Global Coverage, Local Precision',
           description:
-            'Every module and release package is transparently labeled as Planned or Coming Soon until verified builds are published.',
+            'Search cities, regions, and airports worldwide, save favorite locations, or check your current spot with one-time location lookup.',
         },
         {
-          title: 'Calm Visual Hierarchy',
+          title: 'Visual Weather Intelligence',
           description:
-            'High-contrast typography and disciplined spacing designed for quick reading in bright daylight or dark environments.',
+            'Understand changing skies quickly through 24-hour temperature and rain charts, interactive radar layers, and air quality context.',
         },
       ],
     },
     values: {
-      heading: 'Core platform principles',
-      subtitle: 'Built around precision, accessibility, and multi-platform independence.',
+      heading: 'Why ROWEA',
+      subtitle: 'Built around intuitive design, practical speed, and effortless global access.',
       items: [
         {
           index: '01.',
-          title: 'Cross-device continuity',
+          title: 'Intuitive experience',
           description:
-            'A consistent experience whether installed as an Android package or launched as a Progressive Web App on iOS, Windows, macOS, Linux, or Huawei.',
+            'Structured cards, readable numbers, and clear hierarchy make daily conditions and weekly shifts easy to scan in seconds.',
         },
         {
           index: '02.',
-          title: 'Layered atmospheric context',
+          title: 'Modern, focused interface',
           description:
-            'Structured to grow from core daily forecasts into radar, severe alerts, air quality metrics, and longer-term climate perspectives.',
+            'Adaptive Light and Dark surfaces keep forecasts legible in bright outdoor sunlight and comfortable at night—free from distracting clutter.',
         },
         {
           index: '03.',
-          title: 'Transparent security & verification',
+          title: 'Convenient across devices',
           description:
-            'When Android APK releases become available, published builds will include explicit version identifiers, file sizes, and SHA-256 checksums.',
+            'Open ROWEA Weather instantly in your browser or add it to your home screen and desktop dock with offline cached support.',
         },
         {
           index: '04.',
-          title: 'Bilingual & accessible by default',
+          title: 'Bilingual & accessible worldwide',
           description:
-            'Engineered with English and Vietnamese parity, Light and Dark themes, keyboard navigation, and reduced-motion support.',
+            'Switch smoothly between English and Vietnamese, customize °C/°F and wind units, and carry saved favorites wherever you sign in.',
         },
       ],
     },
     ecosystem: {
-      heading: 'The ROWEA ecosystem roadmap',
+      heading: 'Core capabilities of ROWEA Weather',
       subtitle:
-        'Five cohesive modules designed to work together as the platform rolls out. All modules are currently Planned or Coming Soon.',
+        'Eight integrated features working together—from essential daily tracking included free to expanded forecasting, mapping, and air quality in ROWEA Premium.',
       imageAlt: 'Orbital perspective of Earth cloud systems and blue atmospheric horizon',
-      ctaLabel: 'Explore all features',
+      ctaLabel: 'Explore all 8 features',
     },
     experience: {
-      heading: 'A quiet, deliberate app experience',
+      heading: 'A calm, deliberate weather experience',
       subtitle:
-        'Designed to surface temperature, wind, precipitation probability, and atmospheric context without clutter.',
-      disclaimer:
-        'Demo / Concept Preview: The hardware screen imagery below illustrates visual direction only and does not represent live weather data.',
-      imageAlt: 'Smartphone and tablet resting on stone surface displaying a minimal ROWEA Weather concept interface',
-      metricsNote: 'Demo visual only — no live weather API is connected on this website.',
+        'Every metric—temperature, wind, rainfall probability, UV, and pressure—is organized so you spend seconds checking the sky and more time planning your day.',
+      previewNote:
+        'Visual showcase: Launch ROWEA Weather directly in your browser at rowea.pages.dev to explore live conditions and forecasts for any city worldwide.',
+      imageAlt: 'Smartphone and tablet resting on stone surface displaying a minimal ROWEA Weather interface preview',
+      metricsNote: 'Illustrative visual preview of ROWEA Weather across mobile and tablet.',
       highlights: [
-        'Glanceable daily and hourly structure without ad clutter',
+        'Glanceable current conditions, hourly timeline, and 24-hour temperature & rain chart',
         'Adaptive Light and Dark surfaces tuned for outdoor legibility',
-        'Clean multi-location switching planned for everyday travel',
+        'Quick switching between saved global cities and favorite places',
       ],
+      ctaLabel: 'Open ROWEA Weather',
     },
     freemium: {
-      heading: 'Essential weather for everyone. Deeper intelligence coming soon.',
+      heading: 'Essential weather free for everyone. Deeper clarity with Premium.',
       subtitle:
-        'ROWEA plans an accessible Freemium model—core forecasts stay free, while deeper analytical layers arrive later in Premium.',
-      freeTitle: 'Free',
-      freeDesc: 'Everyday weather visibility with essential tools at no cost.',
+        'Start using ROWEA Weather right away at no cost, and unlock extended 14-day forecasts, interactive maps, air quality, and custom alerts when you need more.',
+      freeTitle: 'ROWEA Free',
+      freeDesc: 'Everyday global weather essentials at no cost—free forever.',
       freePoints: [
-        'Core daily and standard forecasts',
-        'Saved location tracking',
-        'Essential weather overview',
+        'Real-time weather & current atmospheric metrics',
+        'Hourly & multi-day forecasts + 24-hour trend chart',
+        'Official severe weather alerts & global city search',
       ],
-      premiumTitle: 'Premium',
-      premiumStatus: 'Coming Soon',
-      premiumDesc: 'Expanded atmospheric tooling planned for future releases. Pricing is not yet announced.',
+      premiumTitle: 'ROWEA Premium',
+      premiumStatus: '3-day free trial',
+      premiumDesc: 'Extended outlook, multi-layer radar maps, air quality details, and custom alert rules.',
       premiumPoints: [
-        'Advanced radar layers & trend analysis',
-        'Enhanced air quality & custom alerts',
-        'Deeper personalization options',
+        'Extended outlook up to 14 days & atmospheric insights',
+        'Interactive weather map (wind, rain, temp, cloud layers)',
+        'Air Quality Index (AQI) breakdown & custom alerts',
       ],
       ctaLabel: 'Compare Free & Premium',
     },
     finalCta: {
-      heading: 'Find the right ROWEA setup for your device',
+      heading: 'Ready to view the world with ROWEA?',
       description:
-        'Visit the Download hub for automatic best-effort platform detection, HarmonyOS guidance, and step-by-step installation instructions.',
-      buttonLabel: 'Go to Download Hub',
-      secondaryLabel: 'Read Installation Guide',
+        'Launch ROWEA Weather straight in your browser or visit our Download & Setup hub to install it cleanly on your phone, tablet, or computer.',
+      buttonLabel: 'Explore ROWEA',
+      secondaryLabel: 'Device Setup Guide',
     },
   },
   features: {
-    kicker: 'Platform Roadmap',
-    heading: 'Five modules. One global view.',
+    kicker: 'Product Capabilities',
+    heading: 'Eight core capabilities. One clear view.',
     subtitle:
-      'ROWEA is organized into focused modules that progressively expand how you observe local weather and broader atmospheric trends.',
-    honestyNotice:
-      'Development transparency: ROWEA Weather and its companion modules are currently in planning and pre-release development. No live weather service is active on this site.',
+      'Everything ROWEA Weather offers today—clearly organized by what is included free and what unlocks with ROWEA Premium.',
+    availabilityNotice:
+      'All eight capabilities below are part of the live ROWEA Weather web platform. Core daily weather tools are included in ROWEA Free, while extended tools carry a ROWEA Premium label.',
     modules: [
       {
-        id: 'weather',
-        name: 'ROWEA Weather',
-        statusLabel: 'Coming Soon',
+        id: 'realtime',
+        name: '1. Real-time Weather',
+        tier: 'free',
+        statusLabel: 'Included in Free',
         summary:
-          'The core companion for clear current conditions, structured hourly timelines, and multi-day outlook across saved locations.',
+          'Check live temperature, feels-like comfort, daily high/low, humidity, wind, pressure, visibility, UV index, precipitation, cloud cover, and sunrise/sunset times.',
         highlights: [
-          'Readable temperature, wind, and precipitation summaries',
-          'Multi-city location management',
-          'Light and Dark interface harmony',
+          'Instant manual refresh whenever conditions shift',
+          'Full current metrics from feels-like to UV & pressure',
+          'Optional one-time current location lookup',
         ],
       },
       {
-        id: 'radar',
-        name: 'ROWEA Radar',
-        statusLabel: 'Planned',
+        id: 'forecast',
+        name: '2. Weather Forecast',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
         summary:
-          'Visual precipitation and cloud-movement layers built to help users anticipate incoming weather shifts with clarity.',
+          'Plan ahead with structured hourly outlooks, hourly rainfall details, multi-day forecasts, and extended outlook coverage up to 14 days in ROWEA Premium.',
         highlights: [
-          'Smooth regional radar framing',
-          'Storm path & precipitation timing context',
-          'Low-clutter map controls',
+          'Hourly conditions & rainfall probability (Free)',
+          'Standard multi-day forecast & 24-hour trend view (Free)',
+          'Extended forecast horizon up to 14 days (Premium)',
+        ],
+      },
+      {
+        id: 'map',
+        name: '3. Interactive Weather Map',
+        tier: 'premium',
+        statusLabel: 'ROWEA Premium',
+        summary:
+          'Visualize shifting weather systems with an interactive multi-layer map featuring Wind, Precipitation, Temperature, and Cloud Cover layers.',
+        highlights: [
+          'Live and forecast timeline scrubbing across map layers',
+          'Active alert zones highlighted directly on the map',
+          'Smooth zoom and recenter map controls',
         ],
       },
       {
         id: 'alerts',
-        name: 'ROWEA Alerts',
-        statusLabel: 'Planned',
+        name: '4. Weather Alerts',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
         summary:
-          'Focused severe-weather notifications prioritizing actionable timing over noisy, repetitive alerts.',
+          'Receive official severe weather alerts at no cost, or configure custom per-location threshold rules for storms, heavy rain, strong winds, and temperature extremes.',
         highlights: [
-          'Severity-tiered warning notifications',
-          'Customizable alert thresholds (Premium planned)',
-          'Clear safety context per region',
+          'Official severe weather advisories always free',
+          'Custom threshold alert rules per location (Premium)',
+          'Active Alerts & personal Alert Log (Premium)',
         ],
       },
       {
         id: 'air',
-        name: 'ROWEA Air',
-        statusLabel: 'Planned',
+        name: '5. Air Quality',
+        tier: 'premium',
+        statusLabel: 'ROWEA Premium',
         summary:
-          'Atmospheric air quality context including particulate indicators and outdoor comfort guidance.',
+          'Monitor air health with Air Quality Index (AQI) readings, individual pollutant levels, and deeper atmospheric metrics.',
         highlights: [
-          'Clear Air Quality Index breakdown',
-          'Pollutant and visibility indicators',
-          'Extended air quality trends (Premium planned)',
+          'Clear Air Quality Index (AQI) status overview',
+          'PM2.5, PM10, O3, NO2, SO2, and CO breakdown',
+          'Extended atmospheric and comfort indicators',
         ],
       },
       {
-        id: 'climate',
-        name: 'ROWEA Climate',
-        statusLabel: 'Planned',
+        id: 'insights',
+        name: '6. Weather Insights',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
         summary:
-          'Longer-horizon seasonal patterns and historical context to help readers understand anomalies beyond a single forecast week.',
+          'Move beyond raw numbers with visual trend charts, smart daily briefings, diurnal temperature swings, and period peak/low/mean metrics.',
         highlights: [
-          'Seasonal pattern comparisons',
-          'Regional temperature & rainfall baselines',
-          'Educational climate context',
+          '24-hour temperature & rain probability chart (Free)',
+          'Atmospheric trend analysis & smart briefings (Premium)',
+          'Diurnal swing and period peak/low/mean metrics (Premium)',
+        ],
+      },
+      {
+        id: 'locations',
+        name: '7. Saved Locations',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
+        summary:
+          'Search cities, regions, and airports across the globe, pin favorite places, browse popular cities, or follow a live multi-location watchlist.',
+        highlights: [
+          'Global search for cities, regions, and airports (Free)',
+          'Favorite saved locations & popular city shortcuts (Free)',
+          'Multi-location live weather watchlist (Premium)',
+        ],
+      },
+      {
+        id: 'personalization',
+        name: '8. Personalized Experience',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
+        summary:
+          'Tailor units, language, light or dark themes, home-screen installation, and cloud sync—plus custom accent themes and layout density in Premium.',
+        highlights: [
+          'Custom °C/°F, wind, pressure units & EN/VI switch (Free)',
+          'Installable web app, offline cached view & cloud sync (Free)',
+          'Accent themes (Navy/Ocean/Slate) & layout density (Premium)',
         ],
       },
     ],
-    bottomCtaTitle: 'Check platform readiness for your device',
+    bottomCtaTitle: 'Experience ROWEA Weather on your device',
     bottomCtaDesc:
-      'See how ROWEA prepares Android APK and cross-platform Progressive Web App installation.',
+      'Open the live web app directly in your browser or check our platform setup guide for quick home-screen access.',
   },
   download: {
-    kicker: 'Platform Distribution',
-    heading: 'Get ROWEA for your device',
+    kicker: 'Multi-Device Access',
+    heading: 'Use or install ROWEA on your device',
     subtitle:
-      'We inspect browser signals locally in your browser to suggest the most suitable installation path—without automatic downloads or forced redirects.',
-    detectedPrefix: 'Detected platform',
-    manualOverrideLabel: 'Not right? Switch manually below or click Change device.',
+      'ROWEA Weather runs directly in your browser today and installs cleanly as a home-screen or desktop app—with no automatic downloads or forced redirects.',
+    detectedPrefix: 'Suggested device',
+    manualOverrideLabel: 'Not your device? Pick your platform manually below or click Change device.',
     accuracyDisclaimer:
-      'Browser-based device detection is best-effort and not 100% accurate (for example, when browsers mask User-Agent strings or share desktop identifiers). Always verify or select your platform manually.',
-    confidenceLabel: 'Detection confidence',
+      'Automatic device suggestions are best-effort and not 100% exact across every browser configuration. Feel free to select your exact operating system manually below.',
+    confidenceLabel: 'Match confidence',
     confidenceLevels: {
       high: 'High',
       medium: 'Medium',
@@ -303,144 +350,144 @@ export const en: TranslationCatalog = {
       macos: 'macOS',
       linux: 'Linux',
       huawei: 'Huawei Device',
-      unknown: 'Unknown / Ambiguous Device',
+      unknown: 'General Web Device',
     },
     noAutoActionNotice:
-      'No files download automatically and no automatic redirects occur without your action.',
+      'Nothing downloads automatically—you stay in full control of what you open or install.',
     apkCard: {
       title: 'Android APK Package',
-      statusPending: 'Coming Soon — Official APK Not Yet Published',
+      statusPending: 'Coming Soon — Direct Web App Recommended Today',
       statusReady: 'Verified Android APK Available',
       versionLabel: 'Version',
       sizeLabel: 'File Size',
       sha256Label: 'SHA-256 Checksum',
-      notPublishedValue: 'Not published yet (Coming Soon)',
+      notPublishedValue: 'In preparation (Coming Soon)',
       buttonComingSoon: 'Android APK — Coming Soon',
       buttonDownload: 'Download Android APK',
       honestyNote:
-        'Phase 1 integrity rule: No placeholder APK URLs, dummy build numbers, or unverified hashes are published here. Release metadata will appear once an official build is signed.',
+        'A standalone signed Android APK is not published yet. In the meantime, you can use ROWEA Weather immediately in your Android browser or add it to your home screen for an app-like experience.',
     },
     pwaCard: {
-      title: 'Progressive Web App (PWA)',
-      statusLabel: 'Planned / Installable Architecture',
+      title: 'Instant Web & Home-Screen App',
+      statusLabel: 'Available Now on rowea.pages.dev',
       description:
-        'For iOS, desktop operating systems, and compatible Huawei browsers, ROWEA prioritizes standards-based PWA installation directly from your browser—no app store lock-in required.',
+        'Use ROWEA Weather right away in any modern browser, or add it directly to your phone’s home screen or desktop dock—no app store download required.',
+      openWebAppCta: 'Open ROWEA Weather',
       openGuideCta: 'Open Step-by-Step Guide',
     },
     huaweiNotice: {
-      title: 'Important Huawei & HarmonyOS Compatibility Note',
+      title: 'Huawei & HarmonyOS Guidance',
       emuiLegacy:
-        'Weak browser hints suggest an Android-based EMUI or earlier HarmonyOS environment. PWA is recommended first; an Android APK may be compatible optionally without requiring Google Mobile Services (GMS), depending on your device build.',
+        'For Android-compatible EMUI or earlier HarmonyOS devices, opening or installing ROWEA Weather from your browser works immediately today; optional APK support will be evaluated when an Android package is released.',
       harmonyNext:
-        'Weak browser hints suggest a possible OpenHarmony / HarmonyOS NEXT environment. Do NOT assume Android APK compatibility on HarmonyOS NEXT—use the PWA path instead.',
+        'On HarmonyOS NEXT, do not assume Android APK compatibility—opening and adding ROWEA Weather through your browser is the recommended path.',
       undetermined:
-        'Huawei devices span distinct architectures (Android-based EMUI, earlier HarmonyOS, and HarmonyOS NEXT). Because browser signals cannot guarantee APK compatibility and HMSCore is not treated as an OS signal, ROWEA recommends PWA first.',
+        'Huawei devices span distinct software generations (Android-based EMUI, earlier HarmonyOS, and HarmonyOS NEXT). Installing or opening ROWEA Weather directly via your browser ensures smooth compatibility across models.',
     },
-    signalsSummaryTitle: 'Observed browser signals (local diagnostic)',
     manualSelectorTitle: 'Select your platform manually',
     manualSelectorSubtitle:
-      'Choose any supported operating system below to view tailored installation guidance.',
+      'Choose any operating system below to see tailored access and installation steps.',
     platforms: {
       android: {
         id: 'android',
         name: 'Android',
-        deliveryLabel: 'Recommended: Android APK (Coming Soon)',
-        badgeText: 'Android APK Priority',
+        deliveryLabel: 'Available Now: Browser & Home-Screen App · APK Coming Soon',
+        badgeText: 'Instant Web App + Upcoming APK',
         headline: 'ROWEA for Android',
         summary:
-          'Compatible Android phones and tablets will receive an official signed Android APK package with transparent SHA-256 verification.',
+          'Open ROWEA Weather immediately in Chrome or your Android browser, and pin it to your home screen for quick full-screen access. A dedicated Android APK package is coming soon.',
         compatibilityNote:
-          'Android devices can install signed APK packages directly once published, or use compatible Chromium browsers for PWA access.',
-        stepsTitle: 'Preparation & installation overview',
+          'Adding ROWEA Weather from Chrome creates a fast home-screen icon with cached offline viewing while the standalone APK is prepared.',
+        stepsTitle: 'Quick setup on Android',
         steps: [
-          'Wait for the official signed APK release metadata (version, size, and SHA-256) to appear on this page.',
-          'Download the APK only from the official ROWEA Download page once published.',
-          'Allow installation from your browser in Android Settings when prompted, then verify and install.',
+          'Open ROWEA Weather (rowea.pages.dev) in Google Chrome or another modern Android browser.',
+          'Tap the browser menu (⋮) and choose "Add to Home screen" or "Install app".',
+          'Confirm to launch ROWEA directly from your Android home screen.',
         ],
       },
       ios: {
         id: 'ios',
         name: 'iOS / iPadOS',
-        deliveryLabel: 'Recommended: Safari PWA',
-        badgeText: 'Safari Add to Home Screen',
+        deliveryLabel: 'Recommended: Safari Add to Home Screen',
+        badgeText: 'iPhone & iPad Web App',
         headline: 'ROWEA for iPhone & iPad',
         summary:
-          'Apple iOS and iPadOS devices do not install Android APK files. ROWEA is designed to run cleanly via Safari Progressive Web App installation.',
+          'Enjoy ROWEA Weather on iPhone and iPad directly in Safari, or add it to your Home Screen for an uncluttered, full-screen app experience.',
         compatibilityNote:
-          'iPadOS 13+ often reports a desktop Mac platform string; ROWEA combines multi-touch and WebKit cues to keep iPad users on the iPadOS PWA guide.',
-        stepsTitle: 'Safari PWA installation overview',
+          'If your iPad was detected similarly to a desktop computer, selecting iOS / iPadOS gives you the dedicated Safari touch-screen setup steps.',
+        stepsTitle: 'Safari installation on iPhone & iPad',
         steps: [
-          'Open ROWEA in Safari on your iPhone or iPad.',
-          'Tap the Share icon in the Safari toolbar.',
-          'Select "Add to Home Screen" and confirm to place ROWEA alongside your apps.',
+          'Open ROWEA Weather (rowea.pages.dev) in Safari on your iPhone or iPad.',
+          'Tap the Share button in the Safari toolbar.',
+          'Select "Add to Home Screen" and tap Add to place ROWEA alongside your apps.',
         ],
       },
       windows: {
         id: 'windows',
         name: 'Windows',
-        deliveryLabel: 'Recommended: Desktop PWA (Edge / Chrome)',
-        badgeText: 'Windows Desktop PWA',
+        deliveryLabel: 'Recommended: Desktop Web App (Edge / Chrome)',
+        badgeText: 'Windows Desktop App',
         headline: 'ROWEA for Windows',
         summary:
-          'Install ROWEA as a standalone desktop window on Windows 10 or Windows 11 using Microsoft Edge or Google Chrome.',
+          'Run ROWEA Weather as a standalone desktop window on Windows 10 or Windows 11 through Microsoft Edge or Google Chrome.',
         compatibilityNote:
-          'No heavy native installer is needed. Installing as a PWA creates a dedicated taskbar shortcut and clean app frame.',
-        stepsTitle: 'Windows PWA overview',
+          'Installing from your browser creates a clean taskbar shortcut and standalone window without a heavy installer.',
+        stepsTitle: 'Quick setup on Windows',
         steps: [
-          'Open ROWEA in Microsoft Edge or Google Chrome.',
-          'Look for the Install App icon in the right side of the address bar (or open Browser Menu → Apps).',
-          'Confirm installation to launch ROWEA in its own desktop window.',
+          'Open ROWEA Weather (rowea.pages.dev) in Microsoft Edge or Google Chrome.',
+          'Click the Install icon on the right side of the address bar (or open Browser Menu → Apps).',
+          'Confirm installation to pin ROWEA to your Windows taskbar or Start menu.',
         ],
       },
       macos: {
         id: 'macos',
         name: 'macOS',
-        deliveryLabel: 'Recommended: Desktop PWA (Chrome / Edge / Safari)',
-        badgeText: 'macOS Desktop PWA',
+        deliveryLabel: 'Recommended: Mac Web App (Safari / Chrome / Edge)',
+        badgeText: 'macOS Dock App',
         headline: 'ROWEA for Mac',
         summary:
-          'Run ROWEA cleanly on macOS as a Progressive Web App via Chrome, Edge, or Safari (macOS Sonoma+ Add to Dock).',
+          'Launch ROWEA Weather on your Mac in Safari (Add to Dock on macOS Sonoma and newer), Google Chrome, or Microsoft Edge.',
         compatibilityNote:
-          'Desktop Mac systems are disambiguated from touch-enabled iPadOS devices using multi-signal pointer and touch-point checks.',
-        stepsTitle: 'macOS PWA overview',
+          'Running ROWEA as a Dock app gives you one-click weather access without cluttering browser tabs.',
+        stepsTitle: 'Quick setup on macOS',
         steps: [
-          'Open ROWEA in Safari (macOS Sonoma or newer) or a Chromium browser such as Chrome or Edge.',
-          'In Safari, choose File → Add to Dock; in Chrome/Edge, click the Install icon in the address bar.',
-          'Launch ROWEA directly from your Mac Dock or Applications folder.',
+          'Open ROWEA Weather (rowea.pages.dev) in Safari, Chrome, or Edge.',
+          'In Safari, choose File → Add to Dock; in Chrome or Edge, click the Install icon in the address bar.',
+          'Open ROWEA anytime straight from your Mac Dock or Applications folder.',
         ],
       },
       linux: {
         id: 'linux',
         name: 'Linux',
-        deliveryLabel: 'Recommended: Desktop PWA',
-        badgeText: 'Linux Browser PWA',
+        deliveryLabel: 'Recommended: Desktop Browser App',
+        badgeText: 'Linux Desktop Web App',
         headline: 'ROWEA for Linux',
         summary:
-          'Use ROWEA directly in any modern Linux browser or install it as a standalone desktop PWA in Chromium-based browsers.',
+          'Use ROWEA Weather in any modern Linux browser or create a standalone desktop launcher using Chrome, Chromium, Brave, or Edge.',
         compatibilityNote:
-          'Desktop Linux setups vary by distribution and browser engine; Chromium and Chrome provide native desktop shortcut creation.',
-        stepsTitle: 'Linux PWA overview',
+          'Works smoothly across desktop Linux distributions with zero extra dependencies.',
+        stepsTitle: 'Quick setup on Linux',
         steps: [
-          'Open ROWEA in Google Chrome, Chromium, Brave, or Microsoft Edge on Linux.',
-          'Open the address bar install prompt or browser menu → Cast, save, and share / Apps → Install ROWEA.',
-          'Pin the generated desktop entry to your application launcher.',
+          'Open ROWEA Weather (rowea.pages.dev) in Chrome, Chromium, Brave, or Microsoft Edge.',
+          'Click the install prompt in the address bar or open Browser Menu → Apps → Install ROWEA.',
+          'Pin the shortcut to your application launcher or dock.',
         ],
       },
       huawei: {
         id: 'huawei',
         name: 'Huawei',
-        deliveryLabel: 'Recommended: PWA First (OS-Dependent APK Note)',
-        badgeText: 'Huawei PWA Priority',
+        deliveryLabel: 'Recommended: Browser & Home-Screen App',
+        badgeText: 'Huawei Web App Priority',
         headline: 'ROWEA for Huawei Devices',
         summary:
-          'Huawei devices span Android-based EMUI, earlier HarmonyOS builds, and HarmonyOS NEXT. ROWEA prioritizes PWA first and never assumes Google Mobile Services.',
+          'Access ROWEA Weather immediately through Huawei Browser or another modern mobile browser and save it to your home screen for quick daily checks.',
         compatibilityNote:
-          'Android APK compatibility must NOT be assumed on HarmonyOS NEXT. Only Android-based EMUI or legacy HarmonyOS builds may support optional APK sideloading once an official APK exists.',
-        stepsTitle: 'Huawei PWA installation overview',
+          'Huawei models run different system environments—from Android-based EMUI and earlier HarmonyOS to HarmonyOS NEXT—so browser installation is the safest universal option.',
+        stepsTitle: 'Quick setup on Huawei',
         steps: [
-          'Open ROWEA in Huawei Browser or a compatible standards-compliant browser on your device.',
-          'Open the browser menu and select "Add to Home Screen" / "Add shortcut" to install the PWA.',
-          'If your device runs Android-based EMUI or earlier HarmonyOS (not HarmonyOS NEXT), check the Android APK section only after official builds release.',
+          'Open ROWEA Weather (rowea.pages.dev) in Huawei Browser or a modern mobile browser.',
+          'Open the browser menu and select "Add to Home Screen" or "Add shortcut".',
+          'Launch ROWEA directly from your home screen without needing third-party app stores.',
         ],
       },
     },
@@ -449,165 +496,184 @@ export const en: TranslationCatalog = {
     kicker: 'Setup Guides',
     heading: 'Platform installation guide',
     subtitle:
-      'Clear, device-specific steps for installing ROWEA via Android APK (when released) or standards-based Progressive Web App.',
-    imageAlt: 'Minimalist workspace with laptop and smartphone prepared for multi-device installation',
+      'Simple, device-specific steps to open ROWEA Weather and save it as a fast app shortcut on mobile and desktop.',
+    imageAlt: 'Minimalist workspace with laptop and smartphone prepared for multi-device access',
     selectPlatformLabel: 'Choose platform guide',
     safetyNote:
-      'Important: Never install unofficial APK files claiming to be ROWEA from third-party mirrors. Only use verified packages published on the official Download page once available.',
-    openDownloadPage: 'Go to Download Hub',
+      'Safety reminder: Only access ROWEA Weather through official ROWEA channels (rowea.pages.dev) and avoid unofficial third-party installers.',
+    openWebApp: 'Open ROWEA Weather',
+    openDownloadPage: 'Back to Download Hub',
   },
   pricing: {
-    kicker: 'Freemium Model',
-    heading: 'Free essentials. Premium depth later.',
+    kicker: 'Plans & Access',
+    heading: 'Free essentials. Premium depth when you want more.',
     subtitle:
-      'ROWEA is structured around an accessible Free foundation for daily weather clarity, paired with a planned Premium tier for deeper atmospheric tools.',
+      'Start using ROWEA Weather free forever, or explore ROWEA Premium for extended 14-day outlooks, multi-layer maps, air quality, and custom alerts.',
     notice:
-      'Phase 1 notice: Payment processing is not implemented and official Premium pricing has not been announced. There are no checkout buttons or active subscriptions on this site.',
+      'Plan overview: ROWEA Free is ready to use immediately inside ROWEA Weather. When eligible, accounts can start a 3-day free trial of ROWEA Premium directly inside the app; online payment checkout rolls out inside the app itself.',
     freeTier: {
-      name: 'Free',
-      subtitle: 'Planned core tier',
+      name: 'ROWEA Free',
+      subtitle: 'Everyday global weather clarity',
+      priceLabel: 'Free forever',
       badge: 'Included',
       description:
-        'Built for everyday weather awareness across all supported platforms without locking essential forecasts behind a paywall.',
+        'Everything needed to track current weather, check daily and hourly changes, search places worldwide, and stay informed on severe weather alerts.',
       features: [
-        'Basic current weather conditions',
-        'Standard hourly and multi-day forecasts',
-        'Saved location tracking',
-        'Essential weather overview and clean Light/Dark UI',
+        'Real-time weather & complete current atmospheric metrics',
+        'Hourly conditions, hourly rainfall & multi-day forecast',
+        '24-hour temperature & rain probability trend chart',
+        'Official severe weather alerts (always free)',
+        'Global city, region & airport search + favorite locations',
+        '°C/°F & wind/pressure units, EN/VI, Light/Dark themes & cloud sync',
       ],
-      ctaLabel: 'View platform readiness',
+      ctaLabel: 'Start with ROWEA Free',
     },
     premiumTier: {
-      name: 'Premium',
-      subtitle: 'Advanced meteorological tools',
-      badge: 'Coming Soon',
+      name: 'ROWEA Premium',
+      subtitle: 'Extended forecasts, maps & air quality',
+      priceLabel: '$2.99 / month · $19.99 / year',
+      vietnamPriceLabel: 'Vietnam reference: 49,000 VND / month · 399,000 VND / year',
+      badge: '3-day free trial',
       description:
-        'Designed for weather enthusiasts, frequent travelers, and planners who want deeper radar, trend diagnostics, and personalized alerts.',
+        'Designed for weather enthusiasts, frequent travelers, and planners who want longer forecast horizons, visual radar maps, air quality details, and tailored alerts.',
       features: [
-        'Advanced radar layers & extended motion playback',
-        'In-depth forecasts & atmospheric trend analysis',
-        'Enhanced air quality breakdowns',
-        'Advanced custom weather alerts',
-        'Extended personalization across synced views',
+        'Extended weather outlook up to 14 days',
+        'Interactive Weather Map (Wind, Precipitation, Temp & Cloud layers)',
+        'Air Quality Index (AQI) & pollutant breakdown (PM2.5, PM10, O3, NO2, SO2, CO)',
+        'Weather Insights: trend analytics, diurnal swing & smart daily briefings',
+        'Custom per-location alert threshold rules + Active Alerts & Alert Log',
+        'Multi-location live watchlist, custom accent themes & layout density',
       ],
-      statusNote: 'Premium — Coming Soon. Pricing and launch schedule will be published in a future phase.',
+      statusNote:
+        'Eligible accounts can activate a 3-day free trial inside ROWEA Weather. Online payment checkout is managed within the application as billing becomes available.',
+      ctaLabel: 'Explore inside ROWEA Weather',
     },
   },
   about: {
-    kicker: 'Our Vision',
-    heading: 'Building a clearer global view of weather.',
+    kicker: 'About ROWEA',
+    heading: 'A smarter, calmer view of our world.',
     subtitle:
-      'ROWEA exists to make global atmospheric information understandable, calm, and dependable across every screen.',
-    visionTitle: 'Why we are building ROWEA',
+      'ROWEA exists to turn complex global weather information into a clear, fast, and dependable daily experience across every screen.',
+    visionTitle: 'Why we built ROWEA',
     visionBody: [
-      'Weather shapes daily decisions—from simple commutes to travel planning and outdoor safety—yet many weather platforms bury essential context beneath cluttered interfaces, aggressive ads, and inconsistent cross-platform experiences.',
-      'ROWEA approaches weather as an architectural information system: pairing clean, readable typography with structured atmospheric modules that scale gracefully from a pocket phone to a desktop monitor.',
-      'In Phase 1, this website introduces the ROWEA brand, explains our five planned modules, and establishes honest, multi-signal device guidance before releasing production applications and binaries.',
+      'Weather shapes everyday choices—from morning commutes and weekend plans to flights and outdoor safety—yet many weather apps overwhelm people with visual noise, intrusive ads, and inconsistent interfaces across devices.',
+      'ROWEA Weather brings clarity first: pairing disciplined typography and structured meteorological views with real-time metrics, multi-day forecasts, interactive atmospheric maps, and air quality context.',
+      'Whether you check one hometown or monitor destinations around the globe, ROWEA keeps essential daily tools free while offering deeper analytical layers through ROWEA Premium.',
     ],
     pillars: [
       {
-        title: 'Design Clarity',
+        title: 'Clarity Over Clutter',
         description:
-          'We prioritize legibility, balanced spacing, and restrained color contrast over sensational weather graphics.',
+          'Every screen highlights what matters right now—temperature, wind, rain chance, and alerts—with clean Light and Dark legibility.',
       },
       {
-        title: 'Cross-Platform Respect',
+        title: 'Built for Every Screen',
         description:
-          'Android, iOS/iPadOS, Windows, macOS, Linux, and Huawei users each receive tailored installation paths that respect their operating system.',
+          'From phones and tablets to desktop workstations, ROWEA works immediately in your browser and installs neatly without platform lock-in.',
       },
       {
-        title: 'Transparent Engineering',
+        title: 'Bilingual & Global',
         description:
-          'We distinguish clearly between concept previews, planned modules, and released builds—never fabricating metrics or links.',
+          'Full English and Vietnamese support, flexible measurement units, and global search make ROWEA welcoming anywhere.',
       },
     ],
-    roadmapNoteTitle: 'Phase 1 Status',
+    roadmapNoteTitle: 'Experience ROWEA Weather Today',
     roadmapNoteBody:
-      'This site is currently the standalone introduction and platform-routing portal (rowea-website). The ROWEA Weather application, backend weather pipelines, and APK binaries are planned for subsequent phases.',
+      'Explore live forecasts, save favorite cities, and customize your display directly in the ROWEA Weather web platform at rowea.pages.dev.',
   },
   support: {
     kicker: 'Help & Answers',
     heading: 'Support & frequently asked questions',
     subtitle:
-      'Clear answers about platform compatibility, PWA vs. APK installation, device detection limits, and Phase 1 availability.',
+      'Find quick answers about using ROWEA Weather, Free vs. Premium features, mobile access, and how to reach our support team.',
     categories: {
       all: 'All Topics',
-      platform: 'Platforms & Detection',
-      installation: 'Installation',
-      releases: 'Releases & Pricing',
+      product: 'Using ROWEA',
+      plans: 'Free & Premium',
+      platforms: 'Devices & Setup',
       privacy: 'Privacy',
     },
     faqHeading: 'Frequently asked questions',
     faqs: [
       {
-        id: 'when-apk',
-        category: 'releases',
-        question: 'Can I download the ROWEA Android APK right now?',
+        id: 'what-is-rowea',
+        category: 'product',
+        question: 'What is ROWEA?',
         answer:
-          'Not yet. In Phase 1, this website introduces the ROWEA platform and prepares the release hub. Rather than publishing fake links or placeholder files, the Android APK slot is clearly marked Coming Soon until a verified, signed build is ready.',
+          'ROWEA is a global weather platform designed to make tracking current conditions, hourly and multi-day forecasts, interactive weather maps, air quality, and weather alerts intuitive across mobile and desktop devices.',
       },
       {
-        id: 'why-pwa-ios',
-        category: 'installation',
-        question: 'Why does ROWEA recommend PWA instead of an APK for iOS, iPadOS, and desktop?',
+        id: 'is-rowea-free',
+        category: 'plans',
+        question: 'Is ROWEA free to use?',
         answer:
-          'Android APK files only run on Android-compatible environments. iPhone, iPad, Windows, macOS, and Linux devices work seamlessly with Progressive Web Apps (PWAs), which install directly from Safari, Edge, or Chrome without requiring third-party packages.',
+          'Yes. ROWEA Free is free forever and includes real-time weather metrics, hourly and multi-day forecasts, 24-hour trend charts, official severe weather alerts, global city search, favorite locations, Light/Dark themes, English & Vietnamese support, and cloud sync when signed in.',
       },
       {
-        id: 'huawei-support',
-        category: 'platform',
-        question: 'How does ROWEA handle Huawei and HarmonyOS devices?',
+        id: 'what-is-premium',
+        category: 'plans',
+        question: 'What is included in ROWEA Premium?',
         answer:
-          'Huawei devices do not all run the same operating system. Devices running Android-based EMUI or earlier HarmonyOS builds may optionally support Android APKs without Google Mobile Services, whereas HarmonyOS NEXT must NOT be assumed to run Android APKs. For that reason, ROWEA prioritizes PWA first across Huawei hardware.',
+          'ROWEA Premium unlocks extended outlooks up to 14 days, the interactive multi-layer weather map (Wind, Precipitation, Temperature, Cloud Cover), Air Quality Index (AQI) and pollutant breakdowns, deeper Weather Insights briefings, custom per-location alert rules, a multi-location live watchlist, and custom accent themes and layout density. Reference rates inside the app are $2.99/month ($19.99/year) or 49,000 VND/month (399,000 VND/year), with a 3-day free trial for eligible accounts.',
       },
       {
-        id: 'detection-accuracy',
-        category: 'platform',
-        question: 'Is automatic device detection 100% accurate?',
+        id: 'check-other-location',
+        category: 'product',
+        question: 'How can I check weather in another location?',
         answer:
-          'No. Modern browsers limit or normalize User-Agent strings, and iPadOS often identifies similarly to Mac desktop browsers. ROWEA combines multiple browser signals on a best-effort basis and always lets you override the platform manually via "Change device".',
+          'Inside ROWEA Weather (rowea.pages.dev), use the global search bar to look up cities, regions, or airports worldwide, pick from popular cities, or save places to your Favorites for quick switching anytime.',
       },
       {
-        id: 'demo-data',
-        category: 'releases',
-        question: 'Are the weather graphics on the Home page showing live weather?',
+        id: 'mobile-support',
+        category: 'platforms',
+        question: 'Does ROWEA support mobile devices?',
         answer:
-          'No. Phase 1 does not connect to any live weather API. Any weather interface visuals shown on this website are explicitly labeled as Demo / Concept Previews.',
+          'Yes. ROWEA Weather works smoothly on iPhone, iPad, Android, and Huawei browsers, and can be added directly to your mobile home screen as a fast app shortcut with offline cached viewing. A standalone Android APK package is also planned as Coming Soon.',
       },
       {
-        id: 'premium-payments',
-        category: 'releases',
-        question: 'How much does ROWEA Premium cost and how do I subscribe?',
+        id: 'contact-support',
+        category: 'product',
+        question: 'How can I contact support?',
         answer:
-          'Official pricing and payment systems are not launched in Phase 1. ROWEA Premium is currently listed as Coming Soon.',
+          'You can reach the ROWEA support team anytime by emailing rowea.support@gmail.com. We are happy to help with product questions, feedback, or platform setup guidance.',
       },
       {
-        id: 'local-storage',
+        id: 'device-detection-limits',
+        category: 'platforms',
+        question: 'What if the Download page suggests the wrong device?',
+        answer:
+          'Browser privacy settings or tablet desktop-mode settings can occasionally cause a browser to suggest another operating system. Simply click "Change device" or select your exact platform manually on the Download or Install page.',
+      },
+      {
+        id: 'website-preferences',
         category: 'privacy',
-        question: 'What does this website store in my browser?',
+        question: 'What does this introduction website remember in my browser?',
         answer:
-          'The ROWEA website stores only your selected interface language (English or Vietnamese) and theme preference (Light or Dark) in browser localStorage so your viewing preference persists across visits.',
+          'This introduction website stores only your chosen interface language (English or Vietnamese) and color theme (Light or Dark) in browser preference storage so your display stays consistent between visits.',
       },
     ],
-    guidanceTitle: 'Need platform-specific steps?',
+    guidanceTitle: 'Still need help?',
     guidanceDescription:
-      'Because Phase 1 has no backend ticket portal or support inbox yet, use the verified guides below to check device compatibility and installation steps.',
+      'Reach out directly by email or browse our device setup and privacy resources below.',
+    contactCardTitle: 'Email ROWEA Support',
+    contactCardDetail: 'Questions, feedback, or setup assistance—write to us directly at rowea.support@gmail.com.',
+    contactCardAction: 'Email rowea.support@gmail.com',
     guidanceSteps: [
       {
-        title: 'Run Device Check',
-        detail: 'View your browser’s detected platform signals or select another OS manually.',
+        title: 'Choose Your Device Setup',
+        detail: 'Check tailored recommendations or switch platforms manually on the Download page.',
         actionLabel: 'Open Download Hub',
         to: '/download',
       },
       {
-        title: 'Follow Step-by-Step Setup',
-        detail: 'Read exact browser and OS instructions for Android, iOS, Desktop, and Huawei.',
+        title: 'Step-by-Step Installation',
+        detail: 'Follow browser and home-screen setup instructions for iOS, Android, Desktop, and Huawei.',
         actionLabel: 'Open Installation Guide',
         to: '/installation',
       },
       {
         title: 'Review Website Privacy',
-        detail: 'Read how static hosting logs and localStorage preferences work in Phase 1.',
+        detail: 'Read how this showcase site handles display preferences and standard hosting traffic.',
         actionLabel: 'Read Privacy Policy',
         to: '/privacy',
       },
@@ -616,35 +682,34 @@ export const en: TranslationCatalog = {
   privacy: {
     kicker: 'Legal & Transparency',
     heading: 'Privacy Policy',
-    lastUpdated: 'Effective for Phase 1 Website Release',
+    lastUpdated: 'Applies to the ROWEA Introduction Website',
     intro:
-      'This Privacy Policy describes the actual technical behavior of the ROWEA Phase 1 showcase website. It applies solely to this informational site and does not cover future ROWEA Weather application releases, which will publish dedicated notices prior to launch.',
+      'This Privacy Policy explains how this ROWEA introduction website operates. It applies to this informational showcase and device-guidance site; when you launch the ROWEA Weather application itself, in-app account and location settings are managed directly within the app.',
     sections: [
       {
-        title: '1. Overview of Phase 1 Website Behavior',
+        title: '1. Informational Website Scope',
         paragraphs: [
-          'The ROWEA website is a static brand, product overview, and platform-routing portal. It does not include user accounts, login forms, weather location tracking, analytics trackers, or payment processors in Phase 1.',
-          'Device detection runs locally inside your browser using standard browser-provided properties (such as User-Agent, platform hints, and touch capability checks) solely to highlight relevant installation instructions on screen. These signals are not transmitted to an application backend by ROWEA.',
+          'This website introduces ROWEA Weather, explains Free and Premium features, and provides installation guidance across mobile and desktop platforms.',
+          'Suggested platform detection on the Download page runs locally inside your browser solely to display matching installation steps on your screen and does not send personal profiles from this website.',
         ],
       },
       {
-        title: '2. Browser localStorage Usage',
+        title: '2. Browser Preference Storage',
         paragraphs: [
-          'To remember your display preferences between page visits, the website stores two non-identifying values in your browser’s localStorage: your chosen language ("en" or "vi") and your chosen theme ("light" or "dark").',
-          'You can clear or disable localStorage at any time through your browser settings; doing so simply resets language and theme choices to defaults.',
+          'To remember your viewing preferences across visits, this website saves only two non-identifying settings in your browser preference storage: your chosen display language ("en" or "vi") and theme ("light" or "dark").',
+          'You can clear or disable browser storage anytime in your browser settings, which simply returns language and theme preferences to automatic defaults.',
         ],
       },
       {
-        title: '3. Hosting Infrastructure & Standard Server Logs',
+        title: '3. Standard Web Hosting Traffic',
         paragraphs: [
-          'Although the ROWEA website itself does not operate an application database or collect personal profiles, static web hosting and content delivery infrastructure (such as Cloudflare Pages or similar CDN/web hosts) automatically process standard HTTP request metadata to deliver pages securely and reliably.',
-          'Such standard infrastructure processing may include your IP address, requested URL path, timestamp, browser user-agent string, and referral headers in accordance with the hosting provider’s operational and security practices.',
+          'Like any modern website, standard web hosting and content delivery infrastructure automatically processes routine connection metadata (such as IP address, requested page path, timestamp, and browser header details) to deliver pages securely and reliably.',
         ],
       },
       {
-        title: '4. Third-Party Links & Future Updates',
+        title: '4. Contact & Policy Updates',
         paragraphs: [
-          'This website makes no claims of third-party privacy certifications or formal legal compliance seals. When ROWEA Weather applications, weather data APIs, or official APK downloads are introduced in future phases, this Privacy Policy will be updated before those features become active.',
+          'If you have questions about this Privacy Policy or how ROWEA handles website preferences, please contact rowea.support@gmail.com. This notice may be updated as ROWEA expands across additional platforms.',
         ],
       },
     ],
@@ -652,33 +717,33 @@ export const en: TranslationCatalog = {
   terms: {
     kicker: 'Legal & Usage',
     heading: 'Terms of Service',
-    lastUpdated: 'Effective for Phase 1 Website Release',
+    lastUpdated: 'Applies to the ROWEA Introduction Website',
     intro:
-      'By accessing the ROWEA Phase 1 website, you agree to the informational terms outlined below.',
+      'By accessing this ROWEA introduction website, you agree to the informational terms described below.',
     sections: [
       {
-        title: '1. Informational Scope (Phase 1)',
+        title: '1. Informational Purpose',
         paragraphs: [
-          'This website introduces the ROWEA brand, planned ecosystem modules (ROWEA Weather, Radar, Alerts, Air, and Climate), and multi-platform installation instructions.',
-          'Features labeled "Coming Soon" or "Planned" represent current development direction and are not active services. Illustrative product previews labeled "Demo" do not represent live weather conditions or forecasts.',
+          'This website introduces the ROWEA brand, outlines the features of ROWEA Free and ROWEA Premium available in ROWEA Weather, and provides multi-platform setup instructions.',
+          'Any items labeled "Coming Soon" (such as upcoming standalone Android APK packaging) reflect planned delivery options not yet published for download.',
         ],
       },
       {
-        title: '2. Software Distribution & Checksums',
+        title: '2. Software Access & Safety',
         paragraphs: [
-          'No Android APK binaries or paid Premium subscriptions are distributed in Phase 1. When official releases become available in later phases, downloads should only be obtained from official ROWEA channels and verified against published SHA-256 checksums.',
+          'Always access ROWEA Weather through official ROWEA links (rowea.pages.dev) and never install unofficial third-party packages claiming to represent ROWEA.',
         ],
       },
       {
-        title: '3. Device Detection & Platform Guidance',
+        title: '3. Device Guidance',
         paragraphs: [
-          'Automated platform detection on the Download page is provided as a best-effort convenience and may occasionally misidentify devices due to browser privacy settings or user-agent masking. Visitors remain responsible for confirming their target operating system before installing software.',
+          'Automated platform suggestions on the Download page are offered as a convenience and may vary depending on browser settings. You remain responsible for confirming your device platform before installing any shortcut or software.',
         ],
       },
       {
-        title: '4. Intellectual Property & Disclaimers',
+        title: '4. Intellectual Property & Contact',
         paragraphs: [
-          'The ROWEA name, wordmark, slogan ("Weather. Everywhere."), and original visual assets on this site belong to the ROWEA project. The website is provided on an "as is" and "as available" basis without warranties of continuous availability or fitness for meteorological safety decisions.',
+          'The ROWEA name, logo, slogan ("Weather. Everywhere."), and original visual assets on this site belong to ROWEA. This website is provided on an "as is" and "as available" basis. For questions, contact rowea.support@gmail.com.',
         ],
       },
     ],

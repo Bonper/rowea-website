@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
-import { ROUTES } from '../config/site';
+import { ExternalLink } from 'lucide-react';
+import { SITE_CONFIG } from '../config/site';
 import { useLanguage } from '../i18n/LanguageContext';
 import { PageHead } from '../components/common/PageHead';
 import { PageIntro } from '../components/layout/PageIntro';
@@ -63,13 +62,15 @@ export function AboutPage() {
                 {t.about.roadmapNoteBody}
               </p>
             </div>
-            <Link
-              to={ROUTES.features}
+            <a
+              href={SITE_CONFIG.appUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#10243B] px-5 py-2.5 text-sm font-semibold text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#246B9E] dark:bg-[#75C8D9] dark:text-[#10243B]"
             >
               <span>{t.common.exploreRowea}</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+              <ExternalLink className="h-4 w-4" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>

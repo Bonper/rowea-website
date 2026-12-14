@@ -8,9 +8,20 @@ export interface RouteMeta {
   description: string;
 }
 
+export type FeatureId =
+  | 'realtime'
+  | 'forecast'
+  | 'map'
+  | 'alerts'
+  | 'air'
+  | 'insights'
+  | 'locations'
+  | 'personalization';
+
 export interface ModuleItem {
-  id: 'weather' | 'radar' | 'alerts' | 'air' | 'climate';
+  id: FeatureId;
   name: string;
+  tier: 'free' | 'freemium' | 'premium';
   statusLabel: string;
   summary: string;
   highlights: string[];
@@ -30,7 +41,7 @@ export interface PlatformGuideContent {
 
 export interface FaqEntry {
   id: string;
-  category: 'platform' | 'installation' | 'releases' | 'privacy';
+  category: 'product' | 'plans' | 'platforms' | 'privacy';
   question: string;
   answer: string;
 }
@@ -42,11 +53,10 @@ export interface TranslationCatalog {
   };
   common: {
     skipToContent: string;
-    demoLabel: string;
-    conceptPreviewNote: string;
+    interfacePreviewLabel: string;
     comingSoon: string;
-    planned: string;
     exploreRowea: string;
+    openWebApp: string;
     getTheApp: string;
     viewInstallGuide: string;
     changeDevice: string;
@@ -77,7 +87,9 @@ export interface TranslationCatalog {
     companyHeading: string;
     legalHeading: string;
     preferencesHeading: string;
-    phaseNotice: string;
+    contactLabel: string;
+    liveAppLabel: string;
+    portalNotice: string;
   };
   home: {
     hero: {
@@ -88,6 +100,7 @@ export interface TranslationCatalog {
       primaryCta: string;
       secondaryCta: string;
       imageAlt: string;
+      captionBadge: string;
     };
     intro: {
       heading: string;
@@ -109,10 +122,11 @@ export interface TranslationCatalog {
     experience: {
       heading: string;
       subtitle: string;
-      disclaimer: string;
+      previewNote: string;
       imageAlt: string;
       metricsNote: string;
       highlights: string[];
+      ctaLabel: string;
     };
     freemium: {
       heading: string;
@@ -137,7 +151,7 @@ export interface TranslationCatalog {
     kicker: string;
     heading: string;
     subtitle: string;
-    honestyNotice: string;
+    availabilityNotice: string;
     modules: ModuleItem[];
     bottomCtaTitle: string;
     bottomCtaDesc: string;
@@ -169,6 +183,7 @@ export interface TranslationCatalog {
       title: string;
       statusLabel: string;
       description: string;
+      openWebAppCta: string;
       openGuideCta: string;
     };
     huaweiNotice: {
@@ -177,7 +192,6 @@ export interface TranslationCatalog {
       harmonyNext: string;
       undetermined: string;
     };
-    signalsSummaryTitle: string;
     manualSelectorTitle: string;
     manualSelectorSubtitle: string;
     platforms: Record<SelectablePlatform, PlatformGuideContent>;
@@ -189,6 +203,7 @@ export interface TranslationCatalog {
     imageAlt: string;
     selectPlatformLabel: string;
     safetyNote: string;
+    openWebApp: string;
     openDownloadPage: string;
   };
   pricing: {
@@ -199,6 +214,7 @@ export interface TranslationCatalog {
     freeTier: {
       name: string;
       subtitle: string;
+      priceLabel: string;
       badge: string;
       description: string;
       features: string[];
@@ -207,10 +223,13 @@ export interface TranslationCatalog {
     premiumTier: {
       name: string;
       subtitle: string;
+      priceLabel: string;
+      vietnamPriceLabel: string;
       badge: string;
       description: string;
       features: string[];
       statusNote: string;
+      ctaLabel: string;
     };
   };
   about: {
@@ -229,15 +248,18 @@ export interface TranslationCatalog {
     subtitle: string;
     categories: {
       all: string;
-      platform: string;
-      installation: string;
-      releases: string;
+      product: string;
+      plans: string;
+      platforms: string;
       privacy: string;
     };
     faqHeading: string;
     faqs: FaqEntry[];
     guidanceTitle: string;
     guidanceDescription: string;
+    contactCardTitle: string;
+    contactCardDetail: string;
+    contactCardAction: string;
     guidanceSteps: { title: string; detail: string; actionLabel: string; to: AppRoute }[];
   };
   privacy: {

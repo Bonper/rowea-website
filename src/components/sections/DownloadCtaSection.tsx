@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
-import { ROUTES } from '../../config/site';
+import { ArrowRight, ExternalLink } from 'lucide-react';
+import { ROUTES, SITE_CONFIG } from '../../config/site';
 import { useLanguage } from '../../i18n/LanguageContext';
 
 export function DownloadCtaSection() {
@@ -20,19 +20,22 @@ export function DownloadCtaSection() {
           </div>
 
           <div className="flex flex-wrap items-center gap-4">
-            <Link
-              to={ROUTES.download}
+            <a
+              href={SITE_CONFIG.appUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#75C8D9] px-6 py-3 text-sm font-semibold text-[#10243B] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#75C8D9]"
             >
               <span>{t.home.finalCta.buttonLabel}</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+              <ExternalLink className="h-4 w-4" aria-hidden="true" />
+            </a>
 
             <Link
-              to={ROUTES.installation}
-              className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#75C8D9]"
+              to={ROUTES.download}
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#75C8D9]"
             >
-              {t.home.finalCta.secondaryLabel}
+              <span>{t.home.finalCta.secondaryLabel}</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </div>

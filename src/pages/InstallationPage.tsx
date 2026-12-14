@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowRight, ShieldAlert } from 'lucide-react';
+import { ArrowRight, ExternalLink, ShieldAlert } from 'lucide-react';
 import { ROUTES, SITE_CONFIG } from '../config/site';
 import { SELECTABLE_PLATFORMS } from '../data/platforms';
 import { detectCurrentDevice } from '../device-detection/detector';
@@ -148,13 +148,25 @@ export function InstallationPage() {
                   </p>
                 </div>
 
-                <Link
-                  to={ROUTES.download}
-                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg bg-[#10243B] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#246B9E] dark:bg-[#75C8D9] dark:text-[#10243B]"
-                >
-                  <span>{t.installation.openDownloadPage}</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
+                <div className="space-y-3">
+                  <a
+                    href={SITE_CONFIG.appUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg bg-[#10243B] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#246B9E] dark:bg-[#75C8D9] dark:text-[#10243B] dark:hover:bg-[#75C8D9]/90"
+                  >
+                    <span>{t.installation.openWebApp}</span>
+                    <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  </a>
+
+                  <Link
+                    to={ROUTES.download}
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-[#10243B]/20 px-5 py-2.5 text-sm font-semibold text-[#10243B] transition-colors hover:bg-[#F3F6FA] dark:border-white/20 dark:text-white dark:hover:bg-[#0E1E31]"
+                  >
+                    <span>{t.installation.openDownloadPage}</span>
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </div>
               </div>
             </div>
           </div>

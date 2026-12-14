@@ -23,6 +23,27 @@ const LanguageContext = createContext<LanguageContextValue | undefined>(undefine
 
 const CATALOGS: Record<Language, TranslationCatalog> = { en, vi };
 
+/**
+ * Detects initial language strictly on first visit when no saved user choice exists.
+ * Vietnamese browser preferences resolve to 'vi'; English and all other locales default to 'en'.
+ */
+export function detectBrowserLanguage(): Language {
+  if (typeof navigator === 'undefined') {
+    return 'en';
+  }
+  const candidates =
+    Array.isArray(navigator.languages) && navigator.languages.length > 0
+      ? navigator.languages
+      : [navigator.language];
+
+  for (const locale of candidates) {
+    if (typeof locale === 'string' && locale.trim().toLowerCase().startsWith('vi')) {
+      return 'vi';
+    }
+  }
+  return 'en';
+}
+
 export function LanguageProvider({
   children,
   initialLanguage = 'en',
@@ -33,16 +54,22 @@ export function LanguageProvider({
   const [language, setLanguageState] = useState<Language>(initialLanguage);
 
   useEffect(() => {
+    let resolved: Language = initialLanguage;
+
     try {
       const saved = window.localStorage.getItem(STORAGE_KEY);
       if (saved === 'en' || saved === 'vi') {
-        setLanguageState(saved);
-        document.documentElement.lang = saved;
+        resolved = saved;
       } else {
-        document.documentElement.lang = initialLanguage;
+        resolved = detectBrowserLanguage();
       }
     } catch {
-      document.documentElement.lang = initialLanguage;
+      resolved = detectBrowserLanguage();
+    }
+
+    setLanguageState(resolved);
+    if (typeof document !== 'undefined') {
+      document.documentElement.lang = resolved;
     }
   }, [initialLanguage]);
 

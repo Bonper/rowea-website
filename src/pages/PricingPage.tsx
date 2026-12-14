@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight, Check, Info } from 'lucide-react';
-import { ROUTES } from '../config/site';
+import { Check, ExternalLink, Info } from 'lucide-react';
+import { SITE_CONFIG } from '../config/site';
 import { useLanguage } from '../i18n/LanguageContext';
 import { PageHead } from '../components/common/PageHead';
 import { PageIntro } from '../components/layout/PageIntro';
@@ -44,7 +43,11 @@ export function PricingPage() {
                   </span>
                 </div>
 
-                <p className="mt-4 text-sm leading-relaxed text-[#10243B]/80 dark:text-[#F3F6FA]/85">
+                <p className="mt-4 text-lg font-bold text-[#10243B] dark:text-white">
+                  {t.pricing.freeTier.priceLabel}
+                </p>
+
+                <p className="mt-2 text-sm leading-relaxed text-[#10243B]/80 dark:text-[#F3F6FA]/85">
                   {t.pricing.freeTier.description}
                 </p>
 
@@ -65,13 +68,15 @@ export function PricingPage() {
               </div>
 
               <div className="mt-8 border-t border-[#10243B]/10 pt-6 dark:border-white/10">
-                <Link
-                  to={ROUTES.download}
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#10243B] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#246B9E] dark:bg-[#75C8D9] dark:text-[#10243B]"
+                <a
+                  href={SITE_CONFIG.appUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#10243B] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#246B9E] dark:bg-[#75C8D9] dark:text-[#10243B] dark:hover:bg-[#75C8D9]/90"
                 >
                   <span>{t.pricing.freeTier.ctaLabel}</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </a>
               </div>
             </article>
 
@@ -92,7 +97,16 @@ export function PricingPage() {
                   </span>
                 </div>
 
-                <p className="mt-4 text-sm leading-relaxed text-[#10243B]/80 dark:text-[#F3F6FA]/85">
+                <div className="mt-4 space-y-1">
+                  <p className="text-lg font-bold text-[#10243B] dark:text-white">
+                    {t.pricing.premiumTier.priceLabel}
+                  </p>
+                  <p className="text-xs font-medium text-[#246B9E] dark:text-[#75C8D9]">
+                    {t.pricing.premiumTier.vietnamPriceLabel}
+                  </p>
+                </div>
+
+                <p className="mt-2 text-sm leading-relaxed text-[#10243B]/80 dark:text-[#F3F6FA]/85">
                   {t.pricing.premiumTier.description}
                 </p>
 
@@ -112,13 +126,22 @@ export function PricingPage() {
                 </ul>
               </div>
 
-              <div className="mt-8 border-t border-[#10243B]/10 pt-6 dark:border-white/10">
+              <div className="mt-8 space-y-4 border-t border-[#10243B]/10 pt-6 dark:border-white/10">
                 <div
                   role="status"
                   className="rounded-lg border border-dashed border-[#10243B]/25 bg-[#F3F6FA] px-4 py-3 text-xs font-medium leading-relaxed text-[#10243B]/80 dark:border-white/25 dark:bg-[#0E1E31] dark:text-[#F3F6FA]/85"
                 >
                   {t.pricing.premiumTier.statusNote}
                 </div>
+                <a
+                  href={SITE_CONFIG.appUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-[#246B9E] transition-colors hover:text-[#10243B] dark:text-[#75C8D9] dark:hover:text-white"
+                >
+                  <span>{t.pricing.premiumTier.ctaLabel}</span>
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </a>
               </div>
             </article>
           </div>

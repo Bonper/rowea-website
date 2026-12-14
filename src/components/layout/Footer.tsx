@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import { ROUTES } from '../../config/site';
+import { ExternalLink, Mail } from 'lucide-react';
+import { ROUTES, SITE_CONFIG } from '../../config/site';
 import { useLanguage } from '../../i18n/LanguageContext';
 import { BrandMark } from '../common/BrandMark';
 import { UtilityControls } from '../common/UtilityControls';
@@ -20,8 +21,30 @@ export function Footer() {
               {t.footer.tagline}
             </p>
             <p className="max-w-sm text-xs leading-relaxed text-[#10243B]/65 dark:text-[#F3F6FA]/70">
-              {t.footer.phaseNotice}
+              {t.footer.portalNotice}
             </p>
+            <div className="space-y-1.5 pt-1 text-xs">
+              <p>
+                <a
+                  href={SITE_CONFIG.appUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 font-semibold text-[#246B9E] hover:text-[#10243B] dark:text-[#75C8D9] dark:hover:text-white"
+                >
+                  <span>{t.footer.liveAppLabel}</span>
+                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              </p>
+              <p>
+                <a
+                  href={`mailto:${SITE_CONFIG.supportEmail}`}
+                  className="inline-flex items-center gap-1.5 text-[#10243B]/80 hover:text-[#246B9E] dark:text-[#F3F6FA]/80 dark:hover:text-[#75C8D9]"
+                >
+                  <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>{SITE_CONFIG.supportEmail}</span>
+                </a>
+              </p>
+            </div>
           </div>
 
           {/* Platform Links */}

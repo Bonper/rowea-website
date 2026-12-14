@@ -6,14 +6,15 @@
     <title>ROWEA — Global Weather Platform | Weather. Everywhere.</title>
     <meta
       name="description"
-      content="Weather. Everywhere. A smarter view of our world. Explore the ROWEA global weather platform and find the right release path for your device."
+      content="Weather. Everywhere. A smarter view of our world. Real-time weather, hourly and multi-day forecasts, interactive weather maps, weather alerts, and weather insights across global locations."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="ROWEA" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="ROWEA — Global Weather Platform | Weather. Everywhere." />
     <meta
       property="og:description"
-      content="Weather. Everywhere. A smarter view of our world. Explore the ROWEA global weather platform and find the right release path for your device."
+      content="Weather. Everywhere. A smarter view of our world. Real-time weather, hourly and multi-day forecasts, interactive weather maps, weather alerts, and weather insights."
     />
     <meta property="og:url" content="https://rowea.app/" />
     <meta property="og:image" content="https://rowea.app/assets/aistudio/ROWEA_LOGO_5340e6bd.png" />
@@ -21,7 +22,7 @@
     <meta name="twitter:title" content="ROWEA — Global Weather Platform | Weather. Everywhere." />
     <meta
       name="twitter:description"
-      content="Weather. Everywhere. A smarter view of our world. Explore the ROWEA global weather platform and find the right release path for your device."
+      content="Weather. Everywhere. A smarter view of our world. Track real-time weather, forecasts, alerts, air quality, and global locations with ROWEA."
     />
     <meta name="twitter:image" content="https://rowea.app/assets/aistudio/ROWEA_LOGO_5340e6bd.png" />
     <link rel="canonical" href="https://rowea.app/" />
@@ -47,6 +48,16 @@
           var storedLang = localStorage.getItem('rowea-lang');
           if (storedLang === 'vi' || storedLang === 'en') {
             document.documentElement.lang = storedLang;
+          } else {
+            var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+            var detected = 'en';
+            for (var i = 0; i < langs.length; i++) {
+              if (typeof langs[i] === 'string' && langs[i].toLowerCase().indexOf('vi') === 0) {
+                detected = 'vi';
+                break;
+              }
+            }
+            document.documentElement.lang = detected;
           }
         } catch (e) {}
       })();

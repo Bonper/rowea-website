@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ChevronDown, ChevronUp } from 'lucide-react';
+import { ArrowRight, ChevronDown, ChevronUp, Mail } from 'lucide-react';
+import { SITE_CONFIG } from '../config/site';
 import { useLanguage } from '../i18n/LanguageContext';
 import type { FaqEntry } from '../i18n/types';
 import { PageHead } from '../components/common/PageHead';
@@ -13,7 +14,7 @@ export function SupportPage() {
   const [category, setCategory] = useState<FilterCategory>('all');
   const [openFaqId, setOpenFaqId] = useState<string | null>(t.support.faqs[0]?.id ?? null);
 
-  const filterKeys: FilterCategory[] = ['all', 'platform', 'installation', 'releases', 'privacy'];
+  const filterKeys: FilterCategory[] = ['all', 'product', 'plans', 'platforms', 'privacy'];
   const filteredFaqs =
     category === 'all'
       ? t.support.faqs
@@ -92,9 +93,27 @@ export function SupportPage() {
             </div>
           </div>
 
-          {/* Honest Support Guidance */}
+          {/* Direct Support & Guides */}
           <div className="space-y-6 border-t border-[#10243B]/10 pt-10 dark:border-white/10">
-            <div className="max-w-2xl space-y-2">
+            <div className="flex flex-col justify-between gap-6 rounded-2xl border border-[#246B9E]/25 bg-white p-6 sm:flex-row sm:items-center sm:p-8 dark:border-[#75C8D9]/25 dark:bg-[#152A42]">
+              <div className="max-w-2xl space-y-1.5">
+                <h2 className="text-xl font-bold text-[#10243B] dark:text-white">
+                  {t.support.contactCardTitle}
+                </h2>
+                <p className="text-sm leading-relaxed text-[#10243B]/75 dark:text-[#F3F6FA]/80">
+                  {t.support.contactCardDetail}
+                </p>
+              </div>
+              <a
+                href={`mailto:${SITE_CONFIG.supportEmail}`}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#10243B] px-5 py-2.5 text-sm font-semibold text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#246B9E] dark:bg-[#75C8D9] dark:text-[#10243B] dark:hover:bg-[#75C8D9]/90"
+              >
+                <Mail className="h-4 w-4" aria-hidden="true" />
+                <span>{t.support.contactCardAction}</span>
+              </a>
+            </div>
+
+            <div className="max-w-2xl space-y-2 pt-2">
               <h2 className="text-2xl font-bold text-[#10243B] dark:text-white">
                 {t.support.guidanceTitle}
               </h2>

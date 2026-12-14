@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
-import { ROUTES, SITE_CONFIG } from '../../config/site';
+import { ArrowRight, ExternalLink } from 'lucide-react';
+import { SITE_CONFIG } from '../../config/site';
 import { useLanguage } from '../../i18n/LanguageContext';
 import { BrandMark } from '../common/BrandMark';
 import { ResilientImage } from '../common/ResilientImage';
@@ -46,19 +45,22 @@ export function HeroSection() {
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
-              <Link
-                to={ROUTES.download}
+              <a
+                href={SITE_CONFIG.appUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#10243B] px-6 py-3 text-sm font-semibold text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#246B9E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#246B9E] dark:bg-[#75C8D9] dark:text-[#10243B] dark:hover:bg-[#75C8D9]/90"
               >
                 <span>{t.home.hero.primaryCta}</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
+                <ExternalLink className="h-4 w-4" aria-hidden="true" />
+              </a>
 
               <a
-                href="#intro"
-                className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-[#10243B]/20 bg-transparent px-5 py-3 text-sm font-semibold text-[#10243B] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#F3F6FA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#246B9E] dark:border-white/20 dark:text-white dark:hover:bg-[#152A42]"
+                href="#features-overview"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-[#10243B]/20 bg-transparent px-5 py-3 text-sm font-semibold text-[#10243B] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#F3F6FA] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#246B9E] dark:border-white/20 dark:text-white dark:hover:bg-[#152A42]"
               >
-                {t.home.hero.secondaryCta}
+                <span>{t.home.hero.secondaryCta}</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </div>
           </div>
@@ -78,7 +80,7 @@ export function HeroSection() {
                 <span aria-hidden="true">·</span>
                 <span>{t.home.hero.kicker}</span>
                 <span aria-hidden="true">·</span>
-                <span className="font-mono">{t.common.planned}</span>
+                <span className="font-medium text-[#246B9E] dark:text-[#75C8D9]">{t.home.hero.captionBadge}</span>
               </figcaption>
             </figure>
           </div>

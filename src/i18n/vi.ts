@@ -7,47 +7,47 @@ export const vi: TranslationCatalog = {
       '/': {
         title: 'ROWEA — Nền tảng Thời tiết Toàn cầu | Weather. Everywhere.',
         description:
-          'Weather. Everywhere. A smarter view of our world. Khám phá nền tảng thời tiết toàn cầu ROWEA và tìm đúng hướng dẫn cài đặt cho thiết bị của bạn.',
+          'Weather. Everywhere. A smarter view of our world. Khám phá ROWEA Weather với thời tiết theo thời gian thực, bản đồ tương tác, chất lượng không khí và cảnh báo chủ động trên mọi thiết bị.',
       },
       '/features': {
         title: 'Tính năng — Nền tảng Thời tiết Toàn cầu ROWEA',
         description:
-          'Tìm hiểu các phân hệ dự kiến trong hệ sinh thái ROWEA: ROWEA Weather, Radar, Alerts, Air và Climate.',
+          'Khám phá tám nhóm tính năng cốt lõi của ROWEA Weather: Thời tiết thực tế, Dự báo, Bản đồ tương tác, Cảnh báo, Chất lượng không khí, Phân tích, Địa điểm và Cá nhân hóa.',
       },
       '/download': {
-        title: 'Tải ROWEA — Nhận diện thiết bị & Trạng thái phát hành',
+        title: 'Tải & Truy cập ROWEA — Hướng dẫn đa thiết bị',
         description:
-          'Xem hướng dẫn cài đặt phù hợp cho Android APK, iOS Safari PWA, Windows, macOS, Linux và thiết bị Huawei.',
+          'Mở ngay ứng dụng web ROWEA Weather hoặc xem hướng dẫn cài đặt gọn nhẹ cho iPhone, iPad, Android, Windows, macOS, Linux và Huawei.',
       },
       '/installation': {
         title: 'Hướng dẫn cài đặt — ROWEA đa nền tảng',
         description:
-          'Hướng dẫn từng bước cài đặt ROWEA trên Android, iPhone, iPad, Windows, macOS, Linux và Huawei.',
+          'Các bước đơn giản để sử dụng và cài đặt ROWEA Weather lên màn hình chính trên iOS, Android, Windows, macOS, Linux và Huawei.',
       },
       '/pricing': {
-        title: 'Gói dịch vụ — ROWEA Free & Premium',
+        title: 'Gói Free & Premium — ROWEA Weather',
         description:
-          'Tìm hiểu mô hình Freemium dự kiến của ROWEA: các tính năng thiết yếu miễn phí và gói Premium sắp ra mắt.',
+          'So sánh ROWEA Free và ROWEA Premium: theo dõi thời tiết hằng ngày miễn phí trọn đời, cùng dự báo 14 ngày, bản đồ nhiều lớp, AQI và cảnh báo tùy chỉnh.',
       },
       '/about': {
-        title: 'Giới thiệu ROWEA — Tầm nhìn & Nền tảng Thời tiết Toàn cầu',
+        title: 'Giới thiệu ROWEA — Nền tảng Thời tiết Toàn cầu',
         description:
-          'Khám phá tầm nhìn của ROWEA trong việc xây dựng nền tảng thời tiết rõ ràng, tin cậy trên mọi thiết bị.',
+          'Tìm hiểu sứ mệnh của ROWEA trong việc mang đến trải nghiệm thông tin thời tiết trực quan, điềm tĩnh và dễ tiếp cận trên toàn cầu.',
       },
       '/support': {
-        title: 'Hỗ trợ & FAQ — Nền tảng Thời tiết Toàn cầu ROWEA',
+        title: 'Hỗ trợ & FAQ — ROWEA Weather',
         description:
-          'Giải đáp thắc mắc về tương thích nền tảng, cách cài đặt PWA/APK và trạng thái giai đoạn 1 của ROWEA.',
+          'Giải đáp các câu hỏi thường gặp về ROWEA Weather, gói Free và Premium, hỗ trợ thiết bị di động và liên hệ hỗ trợ.',
       },
       '/privacy': {
-        title: 'Chính sách quyền riêng tư — Website ROWEA',
+        title: 'Chính sách quyền riêng tư — ROWEA',
         description:
-          'Thông tin minh bạch về cách website giới thiệu ROWEA xử lý tùy chọn trình duyệt và nhật ký hạ tầng lưu trữ.',
+          'Thông tin minh bạch về cách website giới thiệu ROWEA lưu tùy chọn hiển thị và vận hành truy cập web tiêu chuẩn.',
       },
       '/terms': {
-        title: 'Điều khoản sử dụng — Website ROWEA',
+        title: 'Điều khoản sử dụng — ROWEA',
         description:
-          'Điều khoản áp dụng cho việc truy cập website giới thiệu thương hiệu và định hướng phát hành Giai đoạn 1 của ROWEA.',
+          'Điều khoản áp dụng khi truy cập website giới thiệu ROWEA và các liên kết chính thức tới ROWEA Weather.',
       },
       notFound: {
         title: 'Không tìm thấy trang — ROWEA',
@@ -57,11 +57,10 @@ export const vi: TranslationCatalog = {
   },
   common: {
     skipToContent: 'Chuyển tới nội dung chính',
-    demoLabel: 'Demo / Bản xem trước ý tưởng',
-    conceptPreviewNote: 'Hình ảnh minh họa giao diện mẫu — không phải dữ liệu thời tiết thực tế.',
+    interfacePreviewLabel: 'Xem trước giao diện',
     comingSoon: 'Sắp ra mắt',
-    planned: 'Đang hoạch định',
     exploreRowea: 'Khám phá ROWEA',
+    openWebApp: 'Mở ứng dụng web',
     getTheApp: 'Tải ứng dụng',
     viewInstallGuide: 'Hướng dẫn cài đặt',
     changeDevice: 'Đổi thiết bị',
@@ -92,8 +91,10 @@ export const vi: TranslationCatalog = {
     companyHeading: 'Tài nguyên',
     legalHeading: 'Pháp lý',
     preferencesHeading: 'Tùy chọn hiển thị',
-    phaseNotice:
-      'Cổng thông tin thương hiệu và điều hướng nền tảng Giai đoạn 1. Các phân hệ ứng dụng và gói cài đặt gốc đang phát triển và được gắn nhãn rõ ràng khi chưa phát hành.',
+    contactLabel: 'Email hỗ trợ',
+    liveAppLabel: 'Mở ROWEA Weather',
+    portalNotice:
+      'Cổng thông tin giới thiệu và hướng dẫn thiết bị chính thức của ROWEA Weather. Truy cập ứng dụng trực tiếp bất cứ lúc nào tại rowea.pages.dev.',
   },
   home: {
     hero: {
@@ -101,196 +102,242 @@ export const vi: TranslationCatalog = {
       headline: 'Weather. Everywhere.',
       subheadline: 'A smarter view of our world.',
       description:
-        'ROWEA được kiến trúc như một nền tảng thời tiết toàn cầu thống nhất — kết hợp dự báo trực quan, bản đồ khí quyển, chất lượng không khí và trải nghiệm đồng bộ trên di động lẫn máy tính.',
-      primaryCta: 'Tải ứng dụng',
-      secondaryCta: 'Khám phá ROWEA',
+        'ROWEA Weather kết hợp thời tiết theo thời gian thực, dự báo theo giờ và nhiều ngày, bản đồ thời tiết tương tác, chất lượng không khí cùng cảnh báo chủ động trong một trải nghiệm trực quan, dễ dùng trên mọi màn hình.',
+      primaryCta: 'Khám phá ROWEA',
+      secondaryCta: 'Xem tính năng nổi bật',
       imageAlt: 'Đường chân trời đại dương vùng duyên hải với các tầng mây buổi sáng tượng trưng cho quy mô khí quyển toàn cầu',
+      captionBadge: 'Nền tảng Web Trực tuyến',
     },
     intro: {
-      heading: 'Thiết kế vì sự rõ ràng của thông tin khí quyển trên mọi màn hình',
-      lead: 'Thông tin thời tiết cần sự điềm tĩnh, dễ đọc và chuẩn xác — không bị che lấp bởi nhiễu thị giác.',
-      body: 'ROWEA kết hợp tư duy thiết kế lấy con người làm trung tâm cùng kiến trúc dữ liệu khí tượng hiện đại, giúp người dùng phổ thông và người di chuyển thường xuyên theo dõi thay đổi thời tiết dễ dàng trên Android, iOS, máy tính và hệ sinh thái Huawei.',
+      heading: 'Thiết kế vì sự rõ ràng của thời tiết trên mọi màn hình',
+      lead: 'Theo dõi thời tiết hiện tại, xem trước xu hướng sắp tới và quan sát mọi địa điểm quan tâm mà không bị nhiễu thị giác.',
+      body: 'Được xây dựng cho nhịp sống hằng ngày lẫn những chuyến đi xa, ROWEA Weather gói gọn dự báo trực quan, tìm kiếm địa điểm toàn cầu, biểu đồ nhiệt độ và xác suất mưa cùng cảnh báo kịp thời trong một giao diện song ngữ tinh gọn.',
       principles: [
         {
-          title: 'Phân phối trung lập đa nền tảng',
+          title: 'Theo dõi hiện tại & nhiều ngày tới',
           description:
-            'Hỗ trợ linh hoạt giữa Android APK và chuẩn Progressive Web App (PWA) mà không trói buộc người dùng vào một hệ sinh thái duy nhất.',
+            'Nắm bắt nhanh nhiệt độ thực tế, cảm giác thực, gió, tia UV, độ ẩm cùng dự báo theo giờ và nhiều ngày trên một màn hình mạch lạc.',
         },
         {
-          title: 'Minh bạch trạng thái phát triển',
+          title: 'Tìm kiếm toàn cầu, tiện lợi tại chỗ',
           description:
-            'Mọi phân hệ và tệp phát hành đều được gắn nhãn rõ ràng là Đang hoạch định hoặc Sắp ra mắt cho đến khi có bản dựng thực tế.',
+            'Tìm kiếm thành phố, khu vực và sân bay trên thế giới, lưu địa điểm yêu thích hoặc định vị một lần tại nơi bạn đang đứng.',
         },
         {
-          title: 'Phân cấp thị giác tinh gọn',
+          title: 'Trực quan hóa xu hướng thời tiết',
           description:
-            'Kiểu chữ độ tương phản cao và khoảng trắng cân đối giúp đọc nhanh cả ngoài trời nắng gắt lẫn trong chế độ tối.',
+            'Hiểu diễn biến bầu trời nhanh hơn qua biểu đồ nhiệt độ và mưa 24 giờ, lớp bản đồ tương tác và chỉ số chất lượng không khí.',
         },
       ],
     },
     values: {
-      heading: 'Giá trị cốt lõi của nền tảng',
-      subtitle: 'Xây dựng xoay quanh độ chính xác, khả năng tiếp cận và tính độc lập đa thiết bị.',
+      heading: 'Vì sao chọn ROWEA',
+      subtitle: 'Tập trung vào trải nghiệm trực quan, tốc độ truy cập và tính tiện dụng trên toàn cầu.',
       items: [
         {
           index: '01.',
-          title: 'Trải nghiệm liền mạch mọi thiết bị',
+          title: 'Trải nghiệm trực quan, dễ nắm bắt',
           description:
-            'Nhất quán dù sử dụng qua gói Android APK hay cài đặt dưới dạng PWA trên iOS, Windows, macOS, Linux và Huawei.',
+            'Bố cục rõ ràng và phân cấp thông tin hợp lý giúp bạn đọc nhanh điều kiện hiện tại lẫn thay đổi trong ngày chỉ trong vài giây.',
         },
         {
           index: '02.',
-          title: 'Ngữ cảnh khí quyển theo từng lớp',
+          title: 'Giao diện hiện đại, không rối mắt',
           description:
-            'Cấu trúc mở rộng từ dự báo hằng ngày sang radar, cảnh báo thiên tai, chỉ số không khí và phân tích xu hướng khí hậu.',
+            'Chế độ Sáng và Tối tự thích ứng giữ chữ số sắc nét dưới nắng ngoài trời lẫn dịu mắt vào ban đêm.',
         },
         {
           index: '03.',
-          title: 'Kiểm chứng minh bạch khi phát hành',
+          title: 'Tiện lợi trên mọi thiết bị',
           description:
-            'Khi Android APK chính thức ra mắt, mọi bản phát hành đều công khai số phiên bản, dung lượng tệp và mã kiểm tra SHA-256.',
+            'Mở ngay ROWEA Weather trên trình duyệt hoặc ghim lên màn hình chính, thanh công cụ máy tính với bộ nhớ đệm ngoại tuyến.',
         },
         {
           index: '04.',
-          title: 'Song ngữ và trợ năng ngay từ đầu',
+          title: 'Song ngữ & linh hoạt toàn cầu',
           description:
-            'Hoàn thiện đầy đủ tiếng Anh và tiếng Việt, chế độ Sáng/Tối, điều hướng bàn phím và tôn trọng giảm chuyển động.',
+            'Chuyển đổi mượt mà giữa Tiếng Việt và Tiếng Anh, tùy chỉnh đơn vị °C/°F, tốc độ gió và đồng bộ địa điểm khi đăng nhập.',
         },
       ],
     },
     ecosystem: {
-      heading: 'Hệ sinh thái sản phẩm ROWEA',
+      heading: 'Các nhóm tính năng cốt lõi của ROWEA Weather',
       subtitle:
-        'Năm phân hệ được định hướng phát triển đồng bộ trong lộ trình nền tảng. Tất cả các phân hệ hiện đang ở trạng thái Đang hoạch định hoặc Sắp ra mắt.',
+        'Tám nhóm tính năng vận hành đồng bộ — từ theo dõi thời tiết thiết yếu miễn phí hằng ngày đến bản đồ nhiều lớp, dự báo mở rộng và chất lượng không khí trong gói Premium.',
       imageAlt: 'Góc nhìn vệ tinh quỹ đạo với các dải mây Trái Đất và đường chân trời khí quyển xanh',
-      ctaLabel: 'Xem toàn bộ tính năng',
+      ctaLabel: 'Xem đầy đủ 8 nhóm tính năng',
     },
     experience: {
-      heading: 'Trải nghiệm ứng dụng điềm tĩnh và tập trung',
+      heading: 'Trải nghiệm theo dõi thời tiết điềm tĩnh và tập trung',
       subtitle:
-        'Thiết kế để làm nổi bật nhiệt độ, gió, xác suất mưa và bối cảnh khí quyển mà không gây rối mắt.',
-      disclaimer:
-        'Demo / Bản xem trước ý tưởng: Hình ảnh trên thiết bị chỉ minh họa định hướng giao diện, không phải dữ liệu thời tiết thực tế.',
-      imageAlt: 'Điện thoại và máy tính bảng đặt trên nền đá xám hiển thị giao diện ý tưởng tối giản của ROWEA Weather',
-      metricsNote: 'Chỉ là hình ảnh Demo — website giai đoạn 1 chưa kết nối API thời tiết trực tiếp.',
+        'Mọi chỉ số quan trọng — nhiệt độ, gió, xác suất mưa, UV và áp suất — được sắp xếp gọn gàng để bạn dành ít thời gian tra cứu và chủ động hơn cho kế hoạch trong ngày.',
+      previewNote:
+        'Xem trước giao diện: Mở trực tiếp ROWEA Weather tại rowea.pages.dev để trải nghiệm thời tiết và dự báo thực tế cho bất kỳ thành phố nào.',
+      imageAlt: 'Điện thoại và máy tính bảng đặt trên nền đá xám hiển thị giao diện xem trước tối giản của ROWEA Weather',
+      metricsNote: 'Hình ảnh minh họa trải nghiệm ROWEA Weather trên di động và máy tính bảng.',
       highlights: [
-        'Bố cục theo ngày và theo giờ dễ quét nhanh, không quảng cáo gây nhiễu',
-        'Bề mặt Sáng/Tối tối ưu độ tương phản khi xem ngoài trời',
-        'Định hướng quản lý đa địa điểm gọn nhẹ cho công việc và di chuyển',
+        'Theo dõi nhanh điều kiện hiện tại, dòng thời gian theo giờ và biểu đồ nhiệt độ/mưa 24h',
+        'Giao diện Sáng và Tối tối ưu độ tương phản ngoài trời',
+        'Chuyển đổi mượt giữa danh sách thành phố và địa điểm yêu thích',
       ],
+      ctaLabel: 'Mở ROWEA Weather',
     },
     freemium: {
-      heading: 'Miễn phí cho nhu cầu thiết yếu. Chuyên sâu hơn với Premium.',
+      heading: 'Miễn phí cho nhu cầu hằng ngày. Chuyên sâu hơn với Premium.',
       subtitle:
-        'ROWEA hướng tới mô hình Freemium cởi mở — dự báo cơ bản luôn miễn phí, các lớp phân tích nâng cao sẽ xuất hiện ở gói Premium.',
-      freeTitle: 'Free',
-      freeDesc: 'Theo dõi thời tiết hằng ngày với các công cụ cốt lõi hoàn toàn miễn phí.',
+        'Bắt đầu dùng ROWEA Weather ngay lập tức hoàn toàn miễn phí, và mở rộng lên dự báo 14 ngày, bản đồ tương tác, chất lượng không khí cùng cảnh báo tùy chỉnh khi cần.',
+      freeTitle: 'ROWEA Free',
+      freeDesc: 'Đầy đủ công cụ thời tiết thiết yếu hằng ngày — miễn phí trọn đời.',
       freePoints: [
-        'Các tính năng thời tiết cơ bản',
-        'Dự báo thông thường theo ngày và giờ',
-        'Theo dõi các địa điểm quan tâm',
+        'Thời tiết theo thời gian thực & các chỉ số khí tượng cốt lõi',
+        'Dự báo theo giờ, nhiều ngày & biểu đồ xu hướng 24 giờ',
+        'Cảnh báo thời tiết cực đoan chính thức & tìm kiếm toàn cầu',
       ],
-      premiumTitle: 'Premium',
-      premiumStatus: 'Sắp ra mắt',
-      premiumDesc: 'Bộ công cụ phân tích chuyên sâu dự kiến cho các giai đoạn sau. Chưa công bố giá chính thức.',
+      premiumTitle: 'ROWEA Premium',
+      premiumStatus: 'Dùng thử miễn phí 3 ngày',
+      premiumDesc: 'Dự báo mở rộng, bản đồ nhiều lớp, chi tiết chất lượng không khí và cảnh báo cá nhân hóa.',
       premiumPoints: [
-        'Radar nâng cao và phân tích xu hướng',
-        'Dự báo chuyên sâu và chất lượng không khí nâng cao',
-        'Cảnh báo nâng cao và cá nhân hóa sâu',
+        'Dự báo mở rộng tới 14 ngày & phân tích xu hướng chuyên sâu',
+        'Bản đồ thời tiết tương tác (lớp gió, mưa, nhiệt độ, mây)',
+        'Chỉ số chất lượng không khí (AQI) & quy tắc cảnh báo riêng',
       ],
-      ctaLabel: 'Xem chi tiết Free & Premium',
+      ctaLabel: 'So sánh Free & Premium',
     },
     finalCta: {
-      heading: 'Chọn phiên bản ROWEA phù hợp với thiết bị của bạn',
+      heading: 'Sẵn sàng khám phá thời tiết theo cách thông minh hơn?',
       description:
-        'Truy cập trang Tải xuống để kiểm tra nhận diện hệ điều hành tự động (ước lượng), xem lưu ý HarmonyOS và hướng dẫn cài đặt từng bước.',
-      buttonLabel: 'Tới trang Tải xuống',
-      secondaryLabel: 'Xem hướng dẫn cài đặt',
+        'Mở ngay ROWEA Weather trên trình duyệt hoặc xem trang Tải xuống để ghim ứng dụng lên màn hình chính điện thoại và máy tính.',
+      buttonLabel: 'Khám phá ROWEA',
+      secondaryLabel: 'Hướng dẫn theo thiết bị',
     },
   },
   features: {
-    kicker: 'Định hướng sản phẩm',
-    heading: 'Năm phân hệ. Một góc nhìn toàn cầu.',
+    kicker: 'Năng lực sản phẩm',
+    heading: 'Tám nhóm tính năng. Một trải nghiệm thống nhất.',
     subtitle:
-      'ROWEA được tổ chức thành các phân hệ chuyên biệt nhằm mở rộng dần cách người dùng theo dõi thời tiết địa phương và biến động khí quyển.',
-    honestyNotice:
-      'Thông báo minh bạch: ROWEA Weather và các phân hệ đi kèm đang trong giai đoạn hoạch định và phát triển. Website hiện không cung cấp dịch vụ thời tiết trực tuyến.',
+      'Toàn bộ những gì ROWEA Weather đang mang lại cho người dùng — phân tách rõ giữa gói Free miễn phí và ROWEA Premium.',
+    availabilityNotice:
+      'Tất cả tám nhóm tính năng dưới đây đều thuộc nền tảng ROWEA Weather đang hoạt động trực tuyến. Các tính năng thiết yếu hằng ngày có sẵn trong ROWEA Free, phần nâng cao được gắn nhãn ROWEA Premium.',
     modules: [
       {
-        id: 'weather',
-        name: 'ROWEA Weather',
-        statusLabel: 'Sắp ra mắt',
+        id: 'realtime',
+        name: '1. Thời tiết thời gian thực',
+        tier: 'free',
+        statusLabel: 'Có trong gói Free',
         summary:
-          'Ứng dụng cốt lõi cung cấp điều kiện hiện tại rõ ràng, dòng thời gian theo giờ và dự báo nhiều ngày cho các địa điểm đã lưu.',
+          'Xem nhiệt độ hiện tại, nhiệt độ cảm nhận, mức cao/thấp trong ngày, độ ẩm, gió, áp suất, tầm nhìn, chỉ số UV, lượng mưa, độ che phủ mây và giờ mặt trời mọc/lặn.',
         highlights: [
-          'Tóm tắt nhiệt độ, gió và lượng mưa dễ đọc',
-          'Quản lý nhiều thành phố và khu vực',
-          'Giao diện Sáng và Tối đồng bộ',
+          'Làm mới thủ công nhanh chóng bất cứ lúc nào',
+          'Đầy đủ thông số từ cảm nhận thực tế đến UV & áp suất',
+          'Tùy chọn định vị một lần tại vị trí hiện tại',
         ],
       },
       {
-        id: 'radar',
-        name: 'ROWEA Radar',
-        statusLabel: 'Đang hoạch định',
+        id: 'forecast',
+        name: '2. Dự báo thời tiết',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
         summary:
-          'Lớp bản đồ mưa và chuyển động mây trực quan giúp người dùng đón đầu các thay đổi thời tiết đang tiến tới.',
+          'Chủ động kế hoạch với dự báo chi tiết theo giờ, lượng mưa theo giờ, dự báo nhiều ngày và tầm nhìn mở rộng tối đa 14 ngày ở gói ROWEA Premium.',
         highlights: [
-          'Khung radar khu vực mượt mà',
-          'Ngữ cảnh hướng di chuyển mây mưa',
-          'Điều khiển bản đồ tối giản, ít nhiễu',
+          'Diễn biến từng giờ và chi tiết mưa theo giờ (Free)',
+          'Dự báo nhiều ngày tiêu chuẩn & xu hướng 24 giờ (Free)',
+          'Dự báo mở rộng lên tới 14 ngày (Premium)',
+        ],
+      },
+      {
+        id: 'map',
+        name: '3. Bản đồ thời tiết tương tác',
+        tier: 'premium',
+        statusLabel: 'ROWEA Premium',
+        summary:
+          'Quan sát chuyển động thời tiết trực quan qua bản đồ đa lớp gồm Gió, Lượng mưa, Nhiệt độ và Độ che phủ mây.',
+        highlights: [
+          'Kéo dòng thời gian trực tiếp và dự báo trên bản đồ',
+          'Hiển thị trực tiếp các vùng cảnh báo đang hoạt động',
+          'Thu phóng và đưa tâm bản đồ về vị trí mượt mà',
         ],
       },
       {
         id: 'alerts',
-        name: 'ROWEA Alerts',
-        statusLabel: 'Đang hoạch định',
+        name: '4. Cảnh báo thời tiết',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
         summary:
-          'Hệ thống cảnh báo thời tiết cực đoan ưu tiên thời điểm hành động chính xác thay vì thông báo dồn dập.',
+          'Nhận cảnh báo thời tiết cực đoan chính thức luôn miễn phí, hoặc thiết lập ngưỡng cảnh báo riêng theo từng địa điểm cho dông bão, mưa lớn, gió mạnh và nhiệt độ khắc nghiệt.',
         highlights: [
-          'Phân cấp mức độ cảnh báo rõ ràng',
-          'Ngưỡng cảnh báo tùy chỉnh (dự kiến cho Premium)',
-          'Thông tin ngữ cảnh an toàn theo khu vực',
+          'Cảnh báo thời tiết cực đoan chính thức luôn miễn phí',
+          'Quy tắc ngưỡng cảnh báo tùy chỉnh theo địa điểm (Premium)',
+          'Cảnh báo đang hiệu lực & Nhật ký cảnh báo (Premium)',
         ],
       },
       {
         id: 'air',
-        name: 'ROWEA Air',
-        statusLabel: 'Đang hoạch định',
+        name: '5. Chất lượng không khí',
+        tier: 'premium',
+        statusLabel: 'ROWEA Premium',
         summary:
-          'Thông tin chất lượng không khí, các chỉ số hạt mịn và gợi ý mức độ phù hợp cho hoạt động ngoài trời.',
+          'Theo dõi sức khỏe không khí xung quanh với chỉ số AQI, nồng độ từng chất ô nhiễm và các chỉ số khí tượng chuyên sâu.',
         highlights: [
-          'Diễn giải chỉ số chất lượng không khí (AQI)',
-          'Các chỉ số ô nhiễm và tầm nhìn',
-          'Theo dõi chất lượng không khí nâng cao (dự kiến cho Premium)',
+          'Tổng quan Chỉ số Chất lượng Không khí (AQI)',
+          'Chi tiết PM2.5, PM10, O3, NO2, SO2 và CO',
+          'Bổ sung các thông số khí quyển chuyên sâu',
         ],
       },
       {
-        id: 'climate',
-        name: 'ROWEA Climate',
-        statusLabel: 'Đang hoạch định',
+        id: 'insights',
+        name: '6. Phân tích & Gợi ý thời tiết',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
         summary:
-          'Phân tích xu hướng theo mùa và bối cảnh khí hậu dài hạn giúp người đọc hiểu bức tranh vượt ra ngoài một tuần dự báo.',
+          'Đi xa hơn các con số rời rạc với biểu đồ xu hướng 24 giờ, tóm tắt thông minh hằng ngày, biên độ nhiệt ngày-đêm và mức đỉnh/đáy/trung bình theo giai đoạn.',
         highlights: [
-          'So sánh xu hướng theo mùa',
-          'Mốc nền nhiệt độ và lượng mưa khu vực',
-          'Nội dung tham khảo khí hậu dễ hiểu',
+          'Biểu đồ nhiệt độ & xác suất mưa 24 giờ (Free)',
+          'Phân tích xu hướng khí quyển & tóm tắt thông minh (Premium)',
+          'Biên độ nhiệt ngày-đêm và thống kê đỉnh/đáy/trung bình (Premium)',
+        ],
+      },
+      {
+        id: 'locations',
+        name: '7. Quản lý địa điểm',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
+        summary:
+          'Tìm kiếm thành phố, khu vực và sân bay toàn cầu, lưu danh sách yêu thích, truy cập nhanh các đô thị nổi bật hoặc theo dõi danh sách đa điểm trực tiếp.',
+        highlights: [
+          'Tìm kiếm thành phố, khu vực và sân bay toàn cầu (Free)',
+          'Lưu địa điểm yêu thích & các thành phố phổ biến (Free)',
+          'Danh sách theo dõi thời tiết trực tiếp nhiều điểm (Premium)',
+        ],
+      },
+      {
+        id: 'personalization',
+        name: '8. Cá nhân hóa trải nghiệm',
+        tier: 'freemium',
+        statusLabel: 'Free & Premium',
+        summary:
+          'Tùy chỉnh đơn vị đo, ngôn ngữ, chế độ Sáng/Tối, cài đặt lên màn hình chính và đồng bộ đám mây — cùng giao diện màu nhấn và mật độ hiển thị trong gói Premium.',
+        highlights: [
+          'Đơn vị °C/°F, gió, áp suất & chuyển đổi Anh/Việt (Free)',
+          'Cài đặt ứng dụng web, xem bộ nhớ đệm & đồng bộ khi đăng nhập (Free)',
+          'Bảng màu nhấn (Navy/Ocean/Slate) & mật độ bố cục (Premium)',
         ],
       },
     ],
-    bottomCtaTitle: 'Kiểm tra mức độ sẵn sàng cho thiết bị của bạn',
+    bottomCtaTitle: 'Trải nghiệm ROWEA Weather ngay trên thiết bị của bạn',
     bottomCtaDesc:
-      'Xem cách ROWEA chuẩn bị luồng cài đặt Android APK và Progressive Web App trên các nền tảng.',
+      'Mở ngay ứng dụng web trên trình duyệt hoặc xem hướng dẫn đưa ROWEA lên màn hình chính chỉ trong vài chạm.',
   },
   download: {
-    kicker: 'Phân phối nền tảng',
-    heading: 'Tải ROWEA cho thiết bị của bạn',
+    kicker: 'Truy cập đa thiết bị',
+    heading: 'Sử dụng hoặc cài đặt ROWEA trên thiết bị của bạn',
     subtitle:
-      'Hệ thống phân tích cục bộ các tín hiệu trình duyệt để gợi ý hướng cài đặt phù hợp — tuyệt đối không tự động tải tệp hay chuyển hướng khi chưa có thao tác của bạn.',
-    detectedPrefix: 'Thiết bị nhận diện được',
+      'ROWEA Weather hoạt động ngay trên trình duyệt và có thể ghim lên màn hình chính hoặc máy tính — hoàn toàn không tự động tải tệp hay chuyển hướng ngoài ý muốn.',
+    detectedPrefix: 'Thiết bị gợi ý',
     manualOverrideLabel: 'Chưa đúng thiết bị? Chọn thủ công bên dưới hoặc nhấn Đổi thiết bị.',
     accuracyDisclaimer:
-      'Nhận diện thiết bị từ trình duyệt chỉ mang tính ước lượng tốt nhất và không đảm bảo chính xác 100% (ví dụ khi trình duyệt ẩn hoặc giả lập chuỗi User-Agent). Bạn luôn có thể tự chọn hệ điều hành.',
-    confidenceLabel: 'Độ tin cậy nhận diện',
+      'Nhận diện thiết bị từ trình duyệt chỉ mang tính ước lượng và không đảm bảo đúng 100% ở mọi cấu hình trình duyệt. Bạn luôn có thể tự chọn đúng hệ điều hành bên dưới.',
+    confidenceLabel: 'Mức độ phù hợp',
     confidenceLevels: {
       high: 'Cao',
       medium: 'Trung bình',
@@ -303,144 +350,144 @@ export const vi: TranslationCatalog = {
       macos: 'macOS',
       linux: 'Linux',
       huawei: 'Thiết bị Huawei',
-      unknown: 'Chưa xác định rõ thiết bị',
+      unknown: 'Thiết bị Web Phổ thông',
     },
     noAutoActionNotice:
-      'Không tự động tải tệp và không tự chuyển hướng người dùng khi chưa xác nhận.',
+      'Không có tệp nào tự tải xuống — bạn luôn chủ động lựa chọn thao tác mở hoặc cài đặt.',
     apkCard: {
       title: 'Gói cài đặt Android APK',
-      statusPending: 'Sắp ra mắt — Chưa phát hành tệp APK chính thức',
+      statusPending: 'Sắp ra mắt — Khuyên dùng ngay qua trình duyệt',
       statusReady: 'Đã có bản Android APK xác thực',
       versionLabel: 'Phiên bản',
       sizeLabel: 'Dung lượng',
       sha256Label: 'Mã kiểm tra SHA-256',
-      notPublishedValue: 'Chưa công bố (Sắp ra mắt)',
+      notPublishedValue: 'Đang chuẩn bị (Sắp ra mắt)',
       buttonComingSoon: 'Android APK — Sắp ra mắt',
       buttonDownload: 'Tải Android APK',
       honestyNote:
-        'Nguyên tắc Giai đoạn 1: Không tạo liên kết APK giả, số phiên bản ảo hoặc mã hash chưa kiểm chứng. Thông tin thực tế sẽ hiển thị khi có bản ký số chính thức.',
+        'Gói cài đặt Android APK độc lập đang được chuẩn bị để phát hành sau. Hiện tại, bạn có thể dùng ngay ROWEA Weather trên trình duyệt Android hoặc thêm ra màn hình chính để mở nhanh như ứng dụng.',
     },
     pwaCard: {
-      title: 'Progressive Web App (PWA)',
-      statusLabel: 'Kiến trúc ưu tiên cài đặt qua trình duyệt',
+      title: 'Ứng dụng Web & Màn hình chính',
+      statusLabel: 'Sẵn sàng ngay tại rowea.pages.dev',
       description:
-        'Với iOS, máy tính và các thiết bị Huawei tương thích, ROWEA ưu tiên cài đặt chuẩn PWA trực tiếp từ trình duyệt — gọn nhẹ và không phụ thuộc kho ứng dụng bên thứ ba.',
-      openGuideCta: 'Mở hướng dẫn từng bước',
+        'Sử dụng ngay ROWEA Weather trên mọi trình duyệt hiện đại hoặc thêm trực tiếp vào màn hình chính điện thoại, thanh Dock trên máy tính mà không cần qua kho ứng dụng.',
+      openWebAppCta: 'Mở ROWEA Weather',
+      openGuideCta: 'Xem hướng dẫn từng bước',
     },
     huaweiNotice: {
-      title: 'Lưu ý quan trọng về tương thích Huawei & HarmonyOS',
+      title: 'Lưu ý tương thích Huawei & HarmonyOS',
       emuiLegacy:
-        'Tín hiệu trình duyệt gợi ý môi trường EMUI nền Android hoặc HarmonyOS thế hệ trước. Khuyến nghị ưu tiên PWA; tùy chọn APK có thể tương thích trên một số dòng máy không phụ thuộc Google Mobile Services (GMS).',
+        'Trên các dòng máy Huawei chạy EMUI nền Android hoặc HarmonyOS thế hệ trước, bạn có thể mở và thêm ROWEA Weather từ trình duyệt ngay hôm nay; tùy chọn APK sẽ được cân nhắc khi gói Android chính thức phát hành.',
       harmonyNext:
-        'Tín hiệu trình duyệt gợi ý khả năng là môi trường OpenHarmony / HarmonyOS NEXT. KHÔNG được mặc định tương thích Android APK trên HarmonyOS NEXT — vui lòng ưu tiên phương án PWA.',
+        'Trên HarmonyOS NEXT, không mặc định chạy được tệp Android APK — sử dụng và ghim ROWEA Weather trực tiếp từ trình duyệt là phương án phù hợp nhất.',
       undetermined:
-        'Thiết bị Huawei sử dụng nhiều nền tảng khác nhau (EMUI nền Android, HarmonyOS trước đây và HarmonyOS NEXT). Vì tín hiệu trình duyệt không đủ khẳng định tương thích APK và HMSCore không được dùng làm căn cứ quyết định hệ điều hành, ROWEA khuyến nghị ưu tiên PWA.',
+        'Thiết bị Huawei trải dài nhiều thế hệ phần mềm khác nhau (EMUI nền Android, HarmonyOS trước đây và HarmonyOS NEXT). Cài đặt hoặc mở ROWEA Weather từ trình duyệt đảm bảo tương thích ổn định nhất.',
     },
-    signalsSummaryTitle: 'Tín hiệu trình duyệt ghi nhận cục bộ',
     manualSelectorTitle: 'Chọn hệ điều hành thủ công',
     manualSelectorSubtitle:
-      'Chọn bất kỳ nền tảng nào bên dưới để xem hướng dẫn và phương thức cài đặt phù hợp.',
+      'Chọn nền tảng của bạn bên dưới để xem hướng dẫn truy cập và ghim ứng dụng phù hợp.',
     platforms: {
       android: {
         id: 'android',
         name: 'Android',
-        deliveryLabel: 'Khuyến nghị: Android APK (Sắp ra mắt)',
-        badgeText: 'Ưu tiên Android APK',
+        deliveryLabel: 'Sẵn sàng ngay: Trình duyệt & Màn hình chính · APK Sắp ra mắt',
+        badgeText: 'Dùng ngay trên Web + APK sắp tới',
         headline: 'ROWEA cho Android',
         summary:
-          'Các thiết bị Android tương thích sẽ được cung cấp gói Android APK chính thức có chữ ký và mã kiểm tra SHA-256 công khai.',
+          'Mở ngay ROWEA Weather bằng Chrome hoặc trình duyệt Android, sau đó thêm vào màn hình chính để sử dụng toàn màn hình. Gói cài đặt Android APK riêng đang được chuẩn bị.',
         compatibilityNote:
-          'Khi bản phát hành hoàn tất, người dùng có thể cài đặt trực tiếp tệp APK chính thức hoặc dùng PWA qua trình duyệt Chromium.',
-        stepsTitle: 'Tổng quan chuẩn bị cài đặt',
+          'Thêm từ Chrome giúp tạo biểu tượng ứng dụng gọn nhẹ kèm bộ nhớ đệm xem nhanh khi gói APK độc lập chưa phát hành.',
+        stepsTitle: 'Thiết lập nhanh trên Android',
         steps: [
-          'Chờ thông tin phiên bản, dung lượng và mã SHA-256 chính thức được công bố trên trang này.',
-          'Chỉ tải tệp APK trực tiếp từ trang Tải xuống chính thức của ROWEA khi đã phát hành.',
-          'Cho phép cài đặt từ nguồn trình duyệt trong Cài đặt Android khi được hỏi và hoàn tất cài đặt.',
+          'Mở ROWEA Weather (rowea.pages.dev) bằng Google Chrome hoặc trình duyệt Android hiện đại.',
+          'Nhấn menu trình duyệt (⋮) và chọn "Thêm vào màn hình chính" hoặc "Cài đặt ứng dụng".',
+          'Xác nhận để mở ROWEA trực tiếp từ màn hình chính Android.',
         ],
       },
       ios: {
         id: 'ios',
         name: 'iOS / iPadOS',
-        deliveryLabel: 'Khuyến nghị: Safari PWA',
-        badgeText: 'Thêm vào Màn hình chính',
+        deliveryLabel: 'Khuyến nghị: Thêm vào MH chính qua Safari',
+        badgeText: 'Ứng dụng Web cho iPhone & iPad',
         headline: 'ROWEA cho iPhone & iPad',
         summary:
-          'Thiết bị iOS và iPadOS không cài đặt tệp Android APK. ROWEA được thiết kế để sử dụng và cài đặt qua Safari PWA.',
+          'Trải nghiệm ROWEA Weather trên iPhone và iPad trực tiếp qua Safari, hoặc thêm vào Màn hình chính để mở toàn màn hình tiện lợi.',
         compatibilityNote:
-          'iPadOS 13 trở lên thường khai báo chuỗi nền tảng giống Mac; bộ nhận diện kết hợp đa điểm chạm và WebKit để hướng dẫn đúng PWA cho iPad.',
-        stepsTitle: 'Tổng quan cài đặt PWA trên Safari',
+          'Nếu iPad được trình duyệt nhận gần với máy tính để bàn, chọn mục iOS / iPadOS sẽ hiển thị đúng hướng dẫn thao tác cảm ứng trên Safari.',
+        stepsTitle: 'Cài đặt qua Safari trên iPhone & iPad',
         steps: [
-          'Mở ROWEA bằng trình duyệt Safari trên iPhone hoặc iPad.',
+          'Mở ROWEA Weather (rowea.pages.dev) bằng trình duyệt Safari trên iPhone hoặc iPad.',
           'Nhấn biểu tượng Chia sẻ (Share) trên thanh công cụ Safari.',
-          'Chọn "Thêm vào MH chính" (Add to Home Screen) để tạo biểu tượng ứng dụng.',
+          'Chọn "Thêm vào MH chính" (Add to Home Screen) và nhấn Thêm.',
         ],
       },
       windows: {
         id: 'windows',
         name: 'Windows',
-        deliveryLabel: 'Khuyến nghị: Desktop PWA (Edge / Chrome)',
-        badgeText: 'PWA cho Windows',
+        deliveryLabel: 'Khuyến nghị: Ứng dụng Desktop (Edge / Chrome)',
+        badgeText: 'Ứng dụng Web cho Windows',
         headline: 'ROWEA cho Windows',
         summary:
-          'Cài đặt ROWEA như một cửa sổ ứng dụng độc lập trên Windows 10 hoặc Windows 11 thông qua Microsoft Edge hoặc Google Chrome.',
+          'Mở ROWEA Weather dưới dạng cửa sổ ứng dụng độc lập trên Windows 10 hoặc Windows 11 thông qua Microsoft Edge hay Google Chrome.',
         compatibilityNote:
-          'Không cần bộ cài nặng nề. Cài đặt PWA tạo lối tắt trên thanh tác vụ và giao diện cửa sổ gọn gàng.',
-        stepsTitle: 'Tổng quan cài đặt trên Windows',
+          'Không cần bộ cài nặng máy — cài qua trình duyệt sẽ tạo lối tắt gọn gàng trên thanh tác vụ và Start Menu.',
+        stepsTitle: 'Thiết lập nhanh trên Windows',
         steps: [
-          'Mở ROWEA bằng Microsoft Edge hoặc Google Chrome.',
-          'Nhấn biểu tượng Cài đặt ứng dụng ở góc phải thanh địa chỉ (hoặc Menu → Ứng dụng).',
-          'Xác nhận cài đặt để khởi chạy ROWEA trong cửa sổ riêng.',
+          'Mở ROWEA Weather (rowea.pages.dev) bằng Microsoft Edge hoặc Google Chrome.',
+          'Nhấn biểu tượng Cài đặt ở góc phải thanh địa chỉ (hoặc Menu → Ứng dụng).',
+          'Xác nhận để ghim ROWEA lên thanh tác vụ Windows hoặc mở trong cửa sổ riêng.',
         ],
       },
       macos: {
         id: 'macos',
         name: 'macOS',
-        deliveryLabel: 'Khuyến nghị: Desktop PWA (Chrome / Edge / Safari)',
-        badgeText: 'PWA cho macOS',
+        deliveryLabel: 'Khuyến nghị: Ứng dụng Mac (Safari / Chrome / Edge)',
+        badgeText: 'Ứng dụng Dock cho macOS',
         headline: 'ROWEA cho Mac',
         summary:
-          'Sử dụng ROWEA trên macOS dưới dạng Progressive Web App qua Chrome, Edge hoặc Safari (macOS Sonoma trở lên với Add to Dock).',
+          'Sử dụng ROWEA Weather trên máy Mac qua Safari (Thêm vào Dock từ macOS Sonoma trở lên), Google Chrome hoặc Microsoft Edge.',
         compatibilityNote:
-          'Máy Mac để bàn được phân biệt với iPadOS có màn hình cảm ứng nhờ kết hợp nhiều tín hiệu con trỏ và cảm ứng.',
-        stepsTitle: 'Tổng quan cài đặt trên macOS',
+          'Đặt ROWEA trên thanh Dock giúp bạn xem thời tiết chỉ với một cú nhấp mà không làm rối tab trình duyệt.',
+        stepsTitle: 'Thiết lập nhanh trên macOS',
         steps: [
-          'Mở ROWEA bằng Safari (macOS Sonoma trở lên) hoặc trình duyệt Chrome / Edge.',
-          'Trên Safari chọn Tệp → Thêm vào Dock; trên Chrome/Edge nhấn biểu tượng Cài đặt trên thanh địa chỉ.',
-          'Khởi chạy ROWEA trực tiếp từ Dock hoặc thư mục Ứng dụng.',
+          'Mở ROWEA Weather (rowea.pages.dev) trong Safari, Chrome hoặc Edge.',
+          'Trên Safari chọn Tệp → Thêm vào Dock; trên Chrome hoặc Edge nhấn biểu tượng Cài đặt trên thanh địa chỉ.',
+          'Khởi chạy ROWEA bất cứ lúc nào từ thanh Dock hoặc thư mục Ứng dụng.',
         ],
       },
       linux: {
         id: 'linux',
         name: 'Linux',
-        deliveryLabel: 'Khuyến nghị: Desktop PWA',
-        badgeText: 'PWA cho Linux',
+        deliveryLabel: 'Khuyến nghị: Ứng dụng Trình duyệt Desktop',
+        badgeText: 'Ứng dụng Web cho Linux',
         headline: 'ROWEA cho Linux',
         summary:
-          'Sử dụng ROWEA trực tiếp trên mọi trình duyệt Linux hiện đại hoặc cài đặt thành PWA độc lập qua trình duyệt nhân Chromium.',
+          'Sử dụng ROWEA Weather trên mọi trình duyệt Linux hiện đại hoặc tạo lối tắt ứng dụng độc lập qua Chrome, Chromium, Brave hay Edge.',
         compatibilityNote:
-          'Môi trường Linux đa dạng theo bản phân phối; Google Chrome, Chromium và Edge hỗ trợ tạo lối tắt ứng dụng chuẩn desktop.',
-        stepsTitle: 'Tổng quan cài đặt trên Linux',
+          'Hoạt động mượt trên nhiều bản phân phối Linux mà không cần cài thêm phần mềm phụ trợ.',
+        stepsTitle: 'Thiết lập nhanh trên Linux',
         steps: [
-          'Mở ROWEA bằng Google Chrome, Chromium, Brave hoặc Microsoft Edge trên Linux.',
-          'Chọn biểu tượng Cài đặt trên thanh địa chỉ hoặc Menu trình duyệt → Ứng dụng → Cài đặt ROWEA.',
+          'Mở ROWEA Weather (rowea.pages.dev) bằng Chrome, Chromium, Brave hoặc Microsoft Edge.',
+          'Nhấn biểu tượng cài đặt trên thanh địa chỉ hoặc mở Menu trình duyệt → Ứng dụng → Cài đặt ROWEA.',
           'Ghim lối tắt vừa tạo vào trình khởi chạy ứng dụng của bạn.',
         ],
       },
       huawei: {
         id: 'huawei',
         name: 'Huawei',
-        deliveryLabel: 'Khuyến nghị: Ưu tiên PWA (Lưu ý tùy biến OS)',
-        badgeText: 'Ưu tiên PWA cho Huawei',
+        deliveryLabel: 'Khuyến nghị: Trình duyệt & Màn hình chính',
+        badgeText: 'Ưu tiên Web App cho Huawei',
         headline: 'ROWEA cho thiết bị Huawei',
         summary:
-          'Thiết bị Huawei bao gồm nhiều nhánh hệ điều hành khác nhau (EMUI nền Android, HarmonyOS cũ và HarmonyOS NEXT). ROWEA ưu tiên PWA và không phụ thuộc Google Mobile Services.',
+          'Truy cập ngay ROWEA Weather bằng Trình duyệt Huawei hoặc trình duyệt di động hiện đại và lưu ra màn hình chính để theo dõi mỗi ngày.',
         compatibilityNote:
-          'Không mặc định HarmonyOS NEXT tương thích Android APK. Chỉ các dòng EMUI nền Android hoặc HarmonyOS thế hệ cũ mới có thể cân nhắc APK tùy chọn khi bản chính thức ra mắt.',
-        stepsTitle: 'Tổng quan cài đặt PWA trên Huawei',
+          'Các dòng Huawei chạy nhiều môi trường phần mềm khác nhau (từ EMUI nền Android, HarmonyOS trước đây đến HarmonyOS NEXT), nên cài qua trình duyệt là lựa chọn ổn định và đồng nhất nhất.',
+        stepsTitle: 'Thiết lập nhanh trên Huawei',
         steps: [
-          'Mở ROWEA bằng Trình duyệt Huawei (Huawei Browser) hoặc trình duyệt chuẩn web tương thích.',
-          'Mở menu trình duyệt và chọn "Thêm vào màn hình chính" để cài đặt dưới dạng PWA.',
-          'Nếu máy chạy EMUI nền Android hoặc HarmonyOS cũ (không phải HarmonyOS NEXT), chỉ kiểm tra mục APK sau khi bản chính thức phát hành.',
+          'Mở ROWEA Weather (rowea.pages.dev) bằng Trình duyệt Huawei hoặc trình duyệt di động hiện đại.',
+          'Mở menu trình duyệt và chọn "Thêm vào màn hình chính" hoặc "Thêm lối tắt".',
+          'Mở ROWEA trực tiếp từ màn hình chính mà không cần kho ứng dụng trung gian.',
         ],
       },
     },
@@ -449,165 +496,184 @@ export const vi: TranslationCatalog = {
     kicker: 'Hướng dẫn sử dụng',
     heading: 'Hướng dẫn cài đặt theo từng nền tảng',
     subtitle:
-      'Các bước rõ ràng cho từng hệ điều hành: Android APK (khi phát hành) và Progressive Web App (PWA) trên iOS, Desktop và Huawei.',
-    imageAlt: 'Bàn làm việc tối giản với laptop và điện thoại sẵn sàng cài đặt đa nền tảng',
+      'Các bước đơn giản theo từng hệ điều hành để mở ROWEA Weather và lưu thành lối tắt ứng dụng trên điện thoại lẫn máy tính.',
+    imageAlt: 'Bàn làm việc tối giản với laptop và điện thoại sẵn sàng truy cập đa nền tảng',
     selectPlatformLabel: 'Chọn nền tảng cần xem hướng dẫn',
     safetyNote:
-      'Lưu ý an toàn: Không tải tệp APK giả mạo từ các trang bên thứ ba. Chỉ sử dụng gói cài đặt công bố tại trang Tải xuống chính thức của ROWEA khi phát hành.',
-    openDownloadPage: 'Mở trang Tải xuống',
+      'Lưu ý an toàn: Chỉ truy cập ROWEA Weather qua liên kết chính thức (rowea.pages.dev) và tránh cài đặt các tệp không rõ nguồn gốc từ bên thứ ba.',
+    openWebApp: 'Mở ROWEA Weather',
+    openDownloadPage: 'Quay lại trang Tải xuống',
   },
   pricing: {
-    kicker: 'Mô hình Freemium',
-    heading: 'Miễn phí phần cốt lõi. Nâng cao khi sẵn sàng.',
+    kicker: 'Gói dịch vụ',
+    heading: 'Miễn phí phần cốt lõi. Mở rộng khi bạn cần thêm.',
     subtitle:
-      'ROWEA định hướng mô hình Freemium cân bằng — giữ các tính năng thời tiết thiết yếu miễn phí, đồng thời chuẩn bị gói Premium cho nhu cầu chuyên sâu.',
+      'Sử dụng ROWEA Weather miễn phí trọn đời cho nhu cầu hằng ngày, hoặc nâng cấp ROWEA Premium để có dự báo 14 ngày, bản đồ nhiều lớp, AQI và cảnh báo tùy chỉnh.',
     notice:
-      'Lưu ý Giai đoạn 1: Chưa triển khai cổng thanh toán và chưa công bố mức giá chính thức. Không có nút thanh toán hay gói đăng ký hoạt động trên website này.',
+      'Thông tin gói dịch vụ: ROWEA Free sẵn sàng sử dụng ngay trong ROWEA Weather. Tài khoản đủ điều kiện có thể bắt đầu dùng thử miễn phí 3 ngày gói ROWEA Premium trực tiếp trong ứng dụng; thanh toán trực tuyến được quản lý ngay bên trong ứng dụng khi triển khai.',
     freeTier: {
-      name: 'Free',
-      subtitle: 'Gói cơ bản dự kiến',
+      name: 'ROWEA Free',
+      subtitle: 'Theo dõi thời tiết toàn cầu hằng ngày',
+      priceLabel: 'Miễn phí trọn đời',
       badge: 'Miễn phí',
       description:
-        'Phù hợp cho nhu cầu theo dõi thời tiết hằng ngày trên mọi thiết bị mà không giới hạn các thông tin cốt lõi.',
+        'Đầy đủ công cụ để theo dõi điều kiện hiện tại, xem diễn biến theo giờ và nhiều ngày, tìm kiếm địa điểm toàn cầu và nhận cảnh báo thiên tai chính thức.',
       features: [
-        'Các tính năng thời tiết cơ bản',
-        'Dự báo thông thường theo giờ và nhiều ngày',
-        'Theo dõi các địa điểm quan tâm',
-        'Trải nghiệm giao diện Sáng/Tối gọn nhẹ',
+        'Thời tiết thời gian thực & đầy đủ chỉ số hiện tại',
+        'Dự báo theo giờ, lượng mưa theo giờ & dự báo nhiều ngày',
+        'Biểu đồ xu hướng nhiệt độ và xác suất mưa 24 giờ',
+        'Cảnh báo thời tiết cực đoan chính thức (luôn miễn phí)',
+        'Tìm kiếm thành phố, khu vực, sân bay & lưu địa điểm yêu thích',
+        'Tùy chỉnh đơn vị °C/°F, gió, áp suất, Anh/Việt, Sáng/Tối & đồng bộ đám mây',
       ],
-      ctaLabel: 'Xem trạng thái nền tảng',
+      ctaLabel: 'Dùng ngay ROWEA Free',
     },
     premiumTier: {
-      name: 'Premium',
-      subtitle: 'Phân tích khí tượng nâng cao',
-      badge: 'Sắp ra mắt',
+      name: 'ROWEA Premium',
+      subtitle: 'Dự báo mở rộng, bản đồ & không khí',
+      priceLabel: 'Quốc tế: $2.99 / tháng · $19.99 / năm',
+      vietnamPriceLabel: 'Tham chiếu tại Việt Nam: 49.000 đ / tháng · 399.000 đ / năm',
+      badge: 'Dùng thử 3 ngày',
       description:
-        'Hướng tới người dùng cần radar chuyên sâu, phân tích xu hướng dài hơn, dữ liệu không khí chi tiết và cảnh báo tùy biến.',
+        'Dành cho người thường xuyên di chuyển, lập kế hoạch ngoài trời và muốn xem tầm nhìn dài hơn, bản đồ lớp khí quyển, chất lượng không khí cùng quy tắc cảnh báo riêng.',
       features: [
-        'Radar nâng cao và lớp bản đồ chi tiết',
-        'Dự báo chuyên sâu và phân tích xu hướng',
-        'Chất lượng không khí nâng cao',
-        'Cảnh báo thời tiết nâng cao',
-        'Cá nhân hóa trải nghiệm đa thiết bị',
+        'Dự báo mở rộng lên tới 14 ngày',
+        'Bản đồ thời tiết tương tác (lớp Gió, Lượng mưa, Nhiệt độ, Mây)',
+        'Chỉ số chất lượng không khí (AQI) & chi tiết PM2.5, PM10, O3, NO2, SO2, CO',
+        'Phân tích xu hướng, biên độ nhiệt ngày-đêm & tóm tắt thông minh',
+        'Quy tắc ngưỡng cảnh báo tùy chỉnh + Cảnh báo hiệu lực & Nhật ký cảnh báo',
+        'Danh sách theo dõi đa điểm trực tiếp, bảng màu nhấn & mật độ hiển thị',
       ],
-      statusNote: 'Premium — Sắp ra mắt. Bảng giá và lộ trình mở đăng ký sẽ được công bố ở giai đoạn tiếp theo.',
+      statusNote:
+        'Tài khoản đủ điều kiện có thể kích hoạt dùng thử miễn phí 3 ngày ngay trong ROWEA Weather. Cổng thanh toán trực tuyến được tích hợp bên trong ứng dụng khi sẵn sàng.',
+      ctaLabel: 'Khám phá trong ROWEA Weather',
     },
   },
   about: {
-    kicker: 'Tầm nhìn',
-    heading: 'Xây dựng góc nhìn thông minh và rõ ràng hơn về thời tiết toàn cầu.',
+    kicker: 'Giới thiệu ROWEA',
+    heading: 'Một góc nhìn thông minh và điềm tĩnh hơn về thế giới.',
     subtitle:
-      'ROWEA hướng tới mục tiêu giúp mọi người theo dõi và thấu hiểu thế giới thời tiết dễ dàng hơn trên bất kỳ thiết bị nào.',
-    visionTitle: 'Lý do ROWEA ra đời',
+      'ROWEA ra đời để biến thông tin thời tiết toàn cầu thành trải nghiệm rõ ràng, nhanh gọn và đáng tin cậy trên mọi màn hình.',
+    visionTitle: 'Lý do chúng tôi xây dựng ROWEA',
     visionBody: [
-      'Thời tiết tác động trực tiếp đến nhịp sống hằng ngày — từ lộ trình di chuyển đến kế hoạch công việc và an toàn ngoài trời — nhưng nhiều nền tảng lại làm người dùng quá tải bởi quảng cáo, giao diện rối rắm và thiếu đồng nhất giữa các thiết bị.',
-      'ROWEA tiếp cận thời tiết như một hệ thống thông tin chuẩn mực: kết hợp kiểu chữ dễ đọc, phân cấp dữ liệu điềm tĩnh và cấu trúc mô-đun mở rộng mượt mà từ điện thoại tới máy tính.',
-      'Trong Giai đoạn 1, website này giới thiệu thương hiệu ROWEA, trình bày năm phân hệ định hướng và cung cấp hệ thống nhận diện thiết bị trung thực trước khi phát hành ứng dụng và gói cài đặt thực tế.',
+      'Thời tiết gắn liền với từng quyết định mỗi ngày — từ lộ trình đi làm, kế hoạch cuối tuần đến các chuyến bay và an toàn ngoài trời — nhưng nhiều ứng dụng lại khiến người dùng mệt mỏi vì quảng cáo chen ngang, bố cục rối rắm và thiếu đồng bộ giữa các thiết bị.',
+      'ROWEA Weather đặt sự rõ ràng lên hàng đầu: kết hợp kiểu chữ dễ đọc, phân cấp thông tin mạch lạc cùng dữ liệu thời gian thực, dự báo nhiều ngày, bản đồ thời tiết tương tác và chỉ số chất lượng không khí.',
+      'Dù bạn chỉ theo dõi thành phố quê nhà hay quan sát nhiều điểm đến trên thế giới, ROWEA giữ các công cụ thiết yếu miễn phí trọn đời và cung cấp các lớp phân tích sâu hơn qua ROWEA Premium.',
     ],
     pillars: [
       {
-        title: 'Thiết kế rõ ràng',
+        title: 'Rõ ràng hơn, ít nhiễu hơn',
         description:
-          'Ưu tiên khả năng đọc nhanh, khoảng thở thị giác và độ tương phản chuẩn mực thay cho đồ họa phô trương.',
+          'Mỗi màn hình làm nổi bật đúng thông tin cần thiết — nhiệt độ, gió, xác suất mưa và cảnh báo — với độ tương phản dễ nhìn cả ngày lẫn đêm.',
       },
       {
-        title: 'Tôn trọng từng hệ điều hành',
+        title: 'Thân thiện với mọi thiết bị',
         description:
-          'Người dùng Android, iOS/iPadOS, Windows, macOS, Linux và Huawei đều nhận được đúng lộ trình cài đặt phù hợp với thiết bị của mình.',
+          'Từ điện thoại, máy tính bảng đến máy tính bàn, ROWEA chạy mượt trên trình duyệt và dễ dàng ghim ra màn hình chính.',
       },
       {
-        title: 'Kỹ thuật minh bạch',
+        title: 'Song ngữ & hướng tới toàn cầu',
         description:
-          'Phân tách rạch ròi giữa bản xem trước Demo, tính năng đang hoạch định và bản dựng chính thức — không tạo số liệu hay liên kết ảo.',
+          'Hỗ trợ đầy đủ Tiếng Việt và Tiếng Anh, linh hoạt đơn vị đo và tìm kiếm toàn cầu cho mọi người dùng.',
       },
     ],
-    roadmapNoteTitle: 'Trạng thái Giai đoạn 1',
+    roadmapNoteTitle: 'Trải nghiệm ROWEA Weather ngay hôm nay',
     roadmapNoteBody:
-      'Hiện tại dự án này là website giới thiệu độc lập và điều hướng nền tảng (rowea-website). Ứng dụng ROWEA Weather, API thời tiết và tệp APK sẽ được triển khai ở các giai đoạn kế tiếp.',
+      'Mở ứng dụng web ROWEA Weather tại rowea.pages.dev để xem dự báo trực tiếp, lưu các thành phố yêu thích và tùy chỉnh giao diện theo thói quen của bạn.',
   },
   support: {
     kicker: 'Trợ giúp & Giải đáp',
     heading: 'Hỗ trợ & câu hỏi thường gặp',
     subtitle:
-      'Giải đáp rõ ràng về tương thích hệ điều hành, cài đặt PWA so với APK, giới hạn nhận diện thiết bị và trạng thái Giai đoạn 1.',
+      'Giải đáp nhanh về cách sử dụng ROWEA Weather, quyền lợi gói Free và Premium, hỗ trợ trên điện thoại và cách liên hệ đội ngũ hỗ trợ.',
     categories: {
       all: 'Tất cả chủ đề',
-      platform: 'Thiết bị & Nhận diện',
-      installation: 'Cài đặt',
-      releases: 'Phát hành & Gói dịch vụ',
+      product: 'Sử dụng ROWEA',
+      plans: 'Free & Premium',
+      platforms: 'Thiết bị & Cài đặt',
       privacy: 'Quyền riêng tư',
     },
     faqHeading: 'Câu hỏi thường gặp',
     faqs: [
       {
-        id: 'when-apk',
-        category: 'releases',
-        question: 'Tôi có thể tải tệp Android APK của ROWEA ngay bây giờ không?',
+        id: 'what-is-rowea',
+        category: 'product',
+        question: 'ROWEA là gì?',
         answer:
-          'Chưa. Trong Giai đoạn 1, website đóng vai trò giới thiệu nền tảng ROWEA và chuẩn bị trang phân phối. Thay vì đặt liên kết giả hoặc tệp thử nghiệm, mục Android APK được hiển thị rõ ràng là Sắp ra mắt cho đến khi có bản dựng ký số chính thức.',
+          'ROWEA là nền tảng thời tiết toàn cầu được thiết kế để việc theo dõi thời tiết hiện tại, dự báo theo giờ và nhiều ngày, bản đồ thời tiết tương tác, chất lượng không khí và cảnh báo thời tiết trở nên trực quan, dễ hiểu trên cả điện thoại lẫn máy tính.',
       },
       {
-        id: 'why-pwa-ios',
-        category: 'installation',
-        question: 'Vì sao ROWEA khuyến nghị PWA thay vì APK cho iOS, iPadOS và máy tính?',
+        id: 'is-rowea-free',
+        category: 'plans',
+        question: 'ROWEA có miễn phí không?',
         answer:
-          'Tệp Android APK chỉ hoạt động trên môi trường tương thích Android. iPhone, iPad, Windows, macOS và Linux sử dụng chuẩn Progressive Web App (PWA) cài đặt trực tiếp từ Safari, Edge hoặc Chrome mà không cần bộ cài riêng.',
+          'Có. ROWEA Free miễn phí trọn đời và bao gồm thời tiết theo thời gian thực, dự báo theo giờ và nhiều ngày, biểu đồ xu hướng 24 giờ, cảnh báo thời tiết cực đoan chính thức, tìm kiếm thành phố toàn cầu, lưu địa điểm yêu thích, giao diện Sáng/Tối, song ngữ Anh/Việt và đồng bộ đám mây khi đăng nhập.',
       },
       {
-        id: 'huawei-support',
-        category: 'platform',
-        question: 'ROWEA xử lý thiết bị Huawei và HarmonyOS như thế nào?',
+        id: 'what-is-premium',
+        category: 'plans',
+        question: 'ROWEA Premium gồm những gì?',
         answer:
-          'Không phải mọi thiết bị Huawei đều chạy cùng một hệ điều hành. Các máy chạy EMUI nền Android hoặc HarmonyOS thế hệ trước có thể hỗ trợ APK tùy chọn mà không phụ thuộc Google Mobile Services, nhưng HarmonyOS NEXT KHÔNG được mặc định tương thích Android APK. Vì vậy ROWEA luôn ưu tiên PWA trước cho thiết bị Huawei.',
+          'ROWEA Premium mở khóa dự báo mở rộng tới 14 ngày, bản đồ thời tiết tương tác nhiều lớp (Gió, Lượng mưa, Nhiệt độ, Mây), chỉ số chất lượng không khí (AQI) cùng chi tiết các chất ô nhiễm, phân tích và tóm tắt thông minh, quy tắc cảnh báo theo ngưỡng riêng, danh sách theo dõi đa điểm trực tiếp và tùy biến bảng màu nhấn lẫn mật độ giao diện. Mức tham chiếu trong ứng dụng là 49.000 đ/tháng (399.000 đ/năm) tại Việt Nam hoặc $2.99/tháng ($19.99/năm) quốc tế, kèm dùng thử miễn phí 3 ngày cho tài khoản đủ điều kiện.',
       },
       {
-        id: 'detection-accuracy',
-        category: 'platform',
-        question: 'Hệ thống nhận diện thiết bị tự động có chính xác 100% không?',
+        id: 'check-other-location',
+        category: 'product',
+        question: 'Làm sao xem thời tiết tại địa điểm khác?',
         answer:
-          'Không. Các trình duyệt hiện đại thường rút gọn hoặc ẩn chuỗi User-Agent, và iPadOS thường khai báo giống trình duyệt Mac. ROWEA kết hợp nhiều tín hiệu trình duyệt ở mức ước lượng tốt nhất và luôn cho phép bạn chọn lại thủ công qua nút "Đổi thiết bị".',
+          'Trong ứng dụng ROWEA Weather (rowea.pages.dev), bạn chỉ cần dùng thanh tìm kiếm toàn cầu để tra cứu thành phố, khu vực hoặc sân bay trên thế giới, chọn từ các thành phố nổi bật hoặc lưu vào danh sách Yêu thích để chuyển nhanh mọi lúc.',
       },
       {
-        id: 'demo-data',
-        category: 'releases',
-        question: 'Hình ảnh ứng dụng trên Trang chủ có hiển thị thời tiết thực tế không?',
+        id: 'mobile-support',
+        category: 'platforms',
+        question: 'ROWEA có hỗ trợ điện thoại không?',
         answer:
-          'Không. Giai đoạn 1 chưa kết nối API thời tiết. Mọi hình ảnh minh họa giao diện ứng dụng trên website đều được gắn nhãn rõ ràng là Demo / Bản xem trước ý tưởng.',
+          'Có. ROWEA Weather hoạt động mượt trên trình duyệt của iPhone, iPad, Android và Huawei, đồng thời có thể thêm thẳng ra màn hình chính như một ứng dụng nhanh kèm khả năng xem nội dung đã lưu khi ngoại tuyến. Gói cài đặt Android APK riêng cũng đang được chuẩn bị.',
       },
       {
-        id: 'premium-payments',
-        category: 'releases',
-        question: 'Gói ROWEA Premium có giá bao nhiêu và đăng ký ở đâu?',
+        id: 'contact-support',
+        category: 'product',
+        question: 'Liên hệ hỗ trợ bằng cách nào?',
         answer:
-          'Giá chính thức và cổng thanh toán chưa được triển khai trong Giai đoạn 1. Gói ROWEA Premium hiện đang ở trạng thái Sắp ra mắt.',
+          'Bạn có thể liên hệ đội ngũ hỗ trợ ROWEA bất cứ lúc nào qua email rowea.support@gmail.com để được giải đáp về tính năng, phản hồi góp ý hoặc hướng dẫn cài đặt trên thiết bị.',
       },
       {
-        id: 'local-storage',
+        id: 'device-detection-limits',
+        category: 'platforms',
+        question: 'Nếu trang Tải xuống gợi ý chưa đúng thiết bị thì sao?',
+        answer:
+          'Một số cài đặt riêng tư hoặc chế độ máy tính trên máy tính bảng có thể khiến trình duyệt gợi ý khác đi. Bạn chỉ cần nhấn nút "Đổi thiết bị" hoặc chọn trực tiếp hệ điều hành của mình trên trang Tải xuống hay Cài đặt.',
+      },
+      {
+        id: 'website-preferences',
         category: 'privacy',
-        question: 'Website này lưu thông tin gì trên trình duyệt của tôi?',
+        question: 'Website giới thiệu này lưu thông tin gì trên trình duyệt?',
         answer:
-          'Website ROWEA chỉ lưu hai tùy chọn hiển thị là ngôn ngữ (English hoặc Tiếng Việt) và giao diện (Sáng hoặc Tối) trong localStorage của trình duyệt để giữ trải nghiệm nhất quán khi bạn quay lại.',
+          'Website giới thiệu chỉ lưu hai tùy chọn hiển thị của bạn là ngôn ngữ (Tiếng Việt hoặc English) và chế độ màu (Sáng hoặc Tối) trong bộ nhớ tùy chọn trên trình duyệt để giữ giao diện nhất quán khi quay lại.',
       },
     ],
-    guidanceTitle: 'Cần xem hướng dẫn theo thiết bị cụ thể?',
+    guidanceTitle: 'Cần hỗ trợ thêm?',
     guidanceDescription:
-      'Do Giai đoạn 1 chưa mở hệ thống gửi yêu cầu trực tuyến hay hộp thư hỗ trợ riêng, vui lòng sử dụng các trang hướng dẫn chính thức dưới đây.',
+      'Gửi email trực tiếp cho đội ngũ ROWEA hoặc xem nhanh hướng dẫn thiết bị và quyền riêng tư bên dưới.',
+    contactCardTitle: 'Gửi email hỗ trợ ROWEA',
+    contactCardDetail: 'Mọi thắc mắc, góp ý hoặc cần hỗ trợ cài đặt, vui lòng liên hệ trực tiếp qua rowea.support@gmail.com.',
+    contactCardAction: 'Gửi email tới rowea.support@gmail.com',
     guidanceSteps: [
       {
-        title: 'Kiểm tra nhận diện thiết bị',
-        detail: 'Xem hệ điều hành trình duyệt gợi ý hoặc chuyển sang thiết bị khác thủ công.',
+        title: 'Chọn thiết bị của bạn',
+        detail: 'Xem gợi ý cài đặt hoặc tự chọn hệ điều hành phù hợp trên trang Tải xuống.',
         actionLabel: 'Mở trang Tải xuống',
         to: '/download',
       },
       {
         title: 'Xem hướng dẫn từng bước',
-        detail: 'Đọc hướng dẫn cài đặt chi tiết cho Android, iOS, Desktop và Huawei.',
+        detail: 'Thực hiện các bước thêm ra màn hình chính trên iOS, Android, máy tính và Huawei.',
         actionLabel: 'Mở Hướng dẫn cài đặt',
         to: '/installation',
       },
       {
         title: 'Xem minh bạch dữ liệu',
-        detail: 'Tìm hiểu cách hạ tầng lưu trữ và localStorage hoạt động ở Giai đoạn 1.',
+        detail: 'Tìm hiểu cách website giới thiệu xử lý tùy chọn hiển thị và lưu lượng web tiêu chuẩn.',
         actionLabel: 'Đọc Chính sách quyền riêng tư',
         to: '/privacy',
       },
@@ -616,35 +682,34 @@ export const vi: TranslationCatalog = {
   privacy: {
     kicker: 'Pháp lý & Minh bạch',
     heading: 'Chính sách quyền riêng tư',
-    lastUpdated: 'Áp dụng cho Website ROWEA Giai đoạn 1',
+    lastUpdated: 'Áp dụng cho Website giới thiệu ROWEA',
     intro:
-      'Chính sách này mô tả đúng hành vi kỹ thuật thực tế của website giới thiệu ROWEA Giai đoạn 1. Tài liệu chỉ áp dụng cho website thông tin này và không thay thế chính sách riêng khi ứng dụng ROWEA Weather phát hành sau này.',
+      'Chính sách này giải thích cách website giới thiệu ROWEA vận hành. Tài liệu áp dụng cho trang thông tin và hướng dẫn thiết bị này; khi bạn mở ứng dụng ROWEA Weather, tài khoản và quyền vị trí trong ứng dụng được quản lý trực tiếp bên trong ứng dụng.',
     sections: [
       {
-        title: '1. Phạm vi hoạt động thực tế ở Giai đoạn 1',
+        title: '1. Phạm vi của website giới thiệu',
         paragraphs: [
-          'Website ROWEA là cổng thông tin giới thiệu thương hiệu, sản phẩm và hướng dẫn chọn nền tảng ở dạng tĩnh. Giai đoạn 1 không có tài khoản người dùng, biểu mẫu thu thập dữ liệu, định vị thời tiết, công cụ theo dõi hành vi hay cổng thanh toán.',
-          'Tính năng nhận diện thiết bị chạy hoàn toàn cục bộ trong trình duyệt dựa trên các thuộc tính tiêu chuẩn (như User-Agent, gợi ý nền tảng và khả năng cảm ứng) nhằm hiển thị đúng hướng dẫn cài đặt. Các tín hiệu này không được ROWEA gửi về máy chủ ứng dụng riêng.',
+          'Website này giới thiệu nền tảng ROWEA Weather, trình bày rõ các tính năng Free và Premium cùng hướng dẫn cài đặt đa nền tảng.',
+          'Tính năng gợi ý thiết bị trên trang Tải xuống chạy cục bộ ngay trên trình duyệt chỉ để hiển thị đúng hướng dẫn cài đặt lên màn hình và không thu thập hồ sơ cá nhân từ website này.',
         ],
       },
       {
-        title: '2. Sử dụng localStorage trên trình duyệt',
+        title: '2. Lưu tùy chọn hiển thị trên trình duyệt',
         paragraphs: [
-          'Để ghi nhớ lựa chọn hiển thị của bạn giữa các lần truy cập, website chỉ lưu hai giá trị không định danh trong localStorage của trình duyệt: ngôn ngữ ("en" hoặc "vi") và chế độ màu ("light" hoặc "dark").',
-          'Bạn có thể xóa hoặc tắt localStorage bất cứ lúc nào trong cài đặt trình duyệt; khi đó ngôn ngữ và giao diện sẽ trở về thiết lập mặc định.',
+          'Để ghi nhớ lựa chọn giao diện của bạn giữa các lần truy cập, website chỉ lưu hai giá trị không định danh trong bộ nhớ tùy chọn trên trình duyệt: ngôn ngữ hiển thị ("en" hoặc "vi") và chế độ màu ("light" hoặc "dark").',
+          'Bạn có thể xóa hoặc tắt bộ nhớ trình duyệt bất cứ lúc nào trong phần cài đặt; khi đó ngôn ngữ và giao diện sẽ trở về thiết lập tự động mặc định.',
         ],
       },
       {
-        title: '3. Hạ tầng lưu trữ và nhật ký truy cập tiêu chuẩn',
+        title: '3. Hạ tầng lưu trữ web tiêu chuẩn',
         paragraphs: [
-          'Mặc dù bản thân mã nguồn website ROWEA không vận hành cơ sở dữ liệu người dùng, hạ tầng lưu trữ web tĩnh và mạng phân phối nội dung (như Cloudflare Pages hoặc nhà cung cấp máy chủ tương đương) vẫn xử lý dữ liệu yêu cầu HTTP tiêu chuẩn để truyền tải tệp an toàn và ổn định.',
-          'Quá trình vận hành hạ tầng tiêu chuẩn này có thể ghi nhận địa chỉ IP, đường dẫn truy cập, thời điểm, chuỗi trình duyệt (User-Agent) và tiêu đề chuyển tiếp theo chính sách vận hành của nhà cung cấp hạ tầng.',
+          'Giống như mọi website thông thường, hạ tầng lưu trữ web tiêu chuẩn và mạng truyền tải nội dung sẽ xử lý tự động các thông tin kết nối định tuyến cơ bản (như địa chỉ IP, đường dẫn truy cập, thời điểm và thông tin trình duyệt) nhằm truyền tải trang web an toàn và ổn định.',
         ],
       },
       {
-        title: '4. Giới hạn tuyên bố pháp lý và cập nhật tương lai',
+        title: '4. Liên hệ & cập nhật chính sách',
         paragraphs: [
-          'Website này không tự nhận các chứng nhận bảo mật hay chứng chỉ tuân thủ pháp lý chưa được kiểm định. Khi ứng dụng ROWEA Weather, API thời tiết hoặc tệp APK chính thức được triển khai ở các giai đoạn sau, chính sách quyền riêng tư sẽ được cập nhật tương ứng trước khi kích hoạt.',
+          'Nếu bạn có câu hỏi về Chính sách quyền riêng tư hoặc cách website xử lý tùy chọn hiển thị, vui lòng liên hệ rowea.support@gmail.com. Nội dung này có thể được cập nhật khi ROWEA mở rộng thêm nền tảng hỗ trợ.',
         ],
       },
     ],
@@ -652,33 +717,33 @@ export const vi: TranslationCatalog = {
   terms: {
     kicker: 'Pháp lý & Sử dụng',
     heading: 'Điều khoản sử dụng',
-    lastUpdated: 'Áp dụng cho Website ROWEA Giai đoạn 1',
+    lastUpdated: 'Áp dụng cho Website giới thiệu ROWEA',
     intro:
-      'Khi truy cập website giới thiệu ROWEA Giai đoạn 1, bạn đồng ý với các điều khoản thông tin dưới đây.',
+      'Khi truy cập website giới thiệu ROWEA, bạn đồng ý với các điều khoản thông tin dưới đây.',
     sections: [
       {
-        title: '1. Phạm vi thông tin (Giai đoạn 1)',
+        title: '1. Mục đích thông tin',
         paragraphs: [
-          'Website này giới thiệu thương hiệu ROWEA, định hướng năm phân hệ sản phẩm (ROWEA Weather, Radar, Alerts, Air và Climate) cùng hướng dẫn cài đặt đa nền tảng.',
-          'Các tính năng gắn nhãn "Sắp ra mắt" hoặc "Đang hoạch định" phản ánh lộ trình phát triển và chưa phải dịch vụ đang hoạt động. Hình ảnh giao diện gắn nhãn "Demo" chỉ mang tính minh họa ý tưởng, không phải dữ liệu dự báo thực tế.',
+          'Website này giới thiệu thương hiệu ROWEA, tổng quan các tính năng trong gói ROWEA Free và ROWEA Premium của ROWEA Weather cùng hướng dẫn cài đặt đa thiết bị.',
+          'Các mục gắn nhãn "Sắp ra mắt" (chẳng hạn gói cài đặt Android APK độc lập đang chuẩn bị) thể hiện lộ trình bổ sung chưa phát hành tệp tải trực tiếp.',
         ],
       },
       {
-        title: '2. Phát hành phần mềm và kiểm chứng',
+        title: '2. Truy cập ứng dụng & an toàn',
         paragraphs: [
-          'Giai đoạn 1 chưa phân phối tệp cài đặt Android APK hay gói thanh toán Premium. Khi các bản phát hành chính thức ra mắt ở giai đoạn sau, người dùng chỉ nên tải từ kênh chính thức của ROWEA và đối chiếu mã kiểm tra SHA-256 được công bố.',
+          'Vui lòng luôn mở ROWEA Weather qua liên kết chính thức của ROWEA (rowea.pages.dev) và không cài đặt các gói cài đặt không rõ nguồn gốc mạo danh ROWEA.',
         ],
       },
       {
-        title: '3. Nhận diện thiết bị và lựa chọn thủ công',
+        title: '3. Gợi ý thiết bị & xác nhận của người dùng',
         paragraphs: [
-          'Chức năng nhận diện thiết bị trên trang Tải xuống là công cụ hỗ trợ ước lượng và có thể nhận diện chưa chính xác tùy thuộc vào cài đặt bảo mật của trình duyệt. Người dùng có trách nhiệm xác nhận đúng hệ điều hành trước khi thực hiện cài đặt.',
+          'Tính năng gợi ý hệ điều hành trên trang Tải xuống nhằm hỗ trợ tiện lợi và có thể khác tùy theo cài đặt riêng tư của trình duyệt. Người dùng tự xác nhận đúng thiết bị của mình trước khi cài đặt lối tắt hoặc phần mềm.',
         ],
       },
       {
-        title: '4. Quyền sở hữu trí tuệ và miễn trừ',
+        title: '4. Quyền sở hữu trí tuệ & liên hệ',
         paragraphs: [
-          'Tên gọi ROWEA, wordmark, khẩu hiệu ("Weather. Everywhere.") và tài nguyên hình ảnh gốc trên website thuộc quyền sở hữu của dự án ROWEA. Website được cung cấp theo nguyên trạng hiện có và không cấu thành cam kết dịch vụ khí tượng cho các quyết định an toàn.',
+          'Tên thương hiệu ROWEA, logo, khẩu hiệu ("Weather. Everywhere.") và tài nguyên hình ảnh gốc trên website thuộc quyền sở hữu của ROWEA. Website được cung cấp theo nguyên trạng hiện có. Mọi thắc mắc vui lòng gửi về rowea.support@gmail.com.',
         ],
       },
     ],
